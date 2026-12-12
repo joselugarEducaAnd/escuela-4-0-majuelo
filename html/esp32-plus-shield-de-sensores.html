@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4 (qmd-a-elpx)">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESP32 Plus + shield de sensores – Escuela 4.0 en el Majuelo</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Escuela 4.0 en el Majuelo">
+<script>document.querySelector("html").classList.add("js");</script>
+<script src="../libs/jquery/jquery.min.js"> </script>
+<script src="../libs/common_i18n.js"> </script>
+<script src="../libs/common.js"> </script>
+<script src="../libs/exe_export.js"> </script>
+<script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script>
+<link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css">
+<script src="../theme/style.js"> </script>
+<link rel="stylesheet" href="../theme/style.css">
+<link rel="stylesheet" href="../theme/zzz-majuelo.css">
+<!-- MathJax: unicamente el motor local de eXe 4 (v3, SVG). Config (delimitadores
+     + extensiones incl. enclose) via libs/common.js. Sin motor remoto heredado. -->
+<script src="../libs/exe_math/tex-mml-svg.js" id="MathJax-script"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><nav id="siteNav"><ul>
+<li class=""><a href="../index.html" class=" main-node no-ch">Bienvenida</a></li>
+<li class=""><a href="../html/microbit-go.html" class=" no-ch">micro:bit GO</a></li>
+<li class=""><a href="../html/kit-de-sensores-para-microbit.html" class=" no-ch">Kit de sensores para micro:bit</a></li>
+<li class=""><a href="../html/robot-maqueen-plus-v2.html" class=" no-ch">Robot Maqueen Plus V2</a></li>
+<li class="active"><a href="../html/esp32-plus-shield-de-sensores.html" class="active no-ch">ESP32 Plus + shield de sensores</a></li>
+<li class=""><a href="../html/echidna-black-v2.html" class=" no-ch">Echidna Black V2</a></li>
+<li class=""><a href="../html/kit-e-textiles-halopanel.html" class=" no-ch">Kit e-Textiles (HaloPanel)</a></li>
+<li class=""><a href="../html/impresora-3d-bambu-lab-p1s.html" class=" no-ch">Impresora 3D Bambu Lab P1S</a></li>
+<li class=""><a href="../html/cortadora-laser-creality-falcon2-pro.html" class=" no-ch">Cortadora láser Creality Falcon2 Pro</a></li>
+<li class=""><a href="../html/ideas-por-materia.html" class=" no-ch">Ideas por materia</a></li>
+<li class=""><a href="../html/creditos-y-licencias.html" class=" no-ch">Créditos y licencias</a></li>
+</ul></nav><main id="page-esp32-plus-shield-de-sensores" class="page">
+<header class="main-header">
+<div class="package-header"><p class="package-title">Escuela 4.0 en el Majuelo</p></div>
+<div class="page-header"><h1 class="page-title">ESP32 Plus + shield de sensores</h1></div>
+</header>
+<div id="page-content-page-esp32-plus-shield-de-sensores" class="page-content">
+<article class="box no-header"><div class="box-content">
+<div class="idevice_node text" data-idevice-type="text"><div class="marco marco-nota"><p class="marco-titulo">En resumen</p>
+<ul>
+<li><strong>Qué es:</strong> la <strong>ACEBOTT ESP32 Plus</strong> es una placa con forma de Arduino UNO pero con <strong>wifi y bluetooth</strong>. El <strong>shield «9 en 1»</strong> se pincha encima y trae <strong>9 módulos ya soldados</strong> (pulsadores, LED, LED RGB, zumbador, potenciómetro, luz, temperatura, humedad e infrarrojos): <strong>sin cables ni protoboard</strong>.</li>
+<li><strong>Para quién:</strong> Tecnología, Digitalización y Computación y Robótica de 3.º-4.º ESO y Bachillerato; proyectos conectados (IoT): ver datos en el móvil, domótica, estación meteorológica.</li>
+<li><strong>Dificultad:</strong> media-alta. Si es tu primer contacto con la programación de placas, empieza por la <a href="microbit-go.html">micro:bit</a>.</li>
+<li><strong>Tiempo para empezar:</strong> 20 minutos (la primera vez, instalar el software).</li>
+<li><strong>Unidades:</strong> 30 placas (<code>ESP-01</code> a <code>ESP-30</code>) y 30 shields (<code>SHD-NN</code>, con el mismo número que su placa). Almacén del aula 37, mueble blanco.</li>
+</ul>
+</div>
+<section class="level2" id="qué-es-y-qué-puedes-hacer-con-ella">
+<h2 class="">Qué es y qué puedes hacer con ella</h2>
+<p>La ESP32 es el paso siguiente a la micro:bit: más potente, con <strong>wifi</strong>, y se programa en <strong>bloques (ACECode)</strong> o en <strong>C++ (Arduino IDE)</strong>. Con el shield puesto, el primer día se puede encender un LED con un pulsador o leer la temperatura sin conectar un solo cable.</p>
+<section class="level3" id="mapa-del-shield">
+<h3 class="">Mapa del shield</h3>
+<table class="caption-top table tabla-datos">
+<thead>
+<tr class="header">
+<th>Módulo</th>
+<th>Pin del shield</th>
+<th>GPIO (Arduino IDE)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>LED1 (azul)</td>
+<td>D13</td>
+<td>18 ✔</td>
+</tr>
+<tr class="even">
+<td>LED2 (rojo)</td>
+<td>D12</td>
+<td>19 ✔</td>
+</tr>
+<tr class="odd">
+<td>Pulsador SW1</td>
+<td>D2</td>
+<td>26</td>
+</tr>
+<tr class="even">
+<td>Pulsador SW2</td>
+<td>D7</td>
+<td>14</td>
+</tr>
+<tr class="odd">
+<td>Zumbador</td>
+<td>D8</td>
+<td>12</td>
+</tr>
+<tr class="even">
+<td>LED RGB (R-G-B)</td>
+<td>D6-D9-D10</td>
+<td>27-13-5</td>
+</tr>
+<tr class="odd">
+<td>Receptor IR</td>
+<td>D11</td>
+<td>23</td>
+</tr>
+<tr class="even">
+<td>Humedad y temperatura DHT11</td>
+<td>D4</td>
+<td>17</td>
+</tr>
+<tr class="odd">
+<td>Potenciómetro</td>
+<td>A0</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>Sensor de luz</td>
+<td>A1</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>Temperatura LM35</td>
+<td>A2</td>
+<td>35</td>
+</tr>
+</tbody>
+</table>
+<p>✔ = comprobado en el aula 37 (noviembre de 2026). El resto se ha deducido de la serigrafía: compruébalo la primera vez que uses cada módulo. En <strong>ACECode</strong> no hace falta: la extensión del shield ya conoce cada módulo.</p>
+</section>
+</section>
+<section class="level2" id="qué-te-llevas-en-préstamo">
+<h2 class="">Qué te llevas en préstamo</h2>
+<p>Caja de la placa (con su <strong>cable USB-B</strong>, el de Arduino) + <strong>shield</strong> con el mismo número. Un kit por pareja. El shield se deja puesto sobre la placa.</p>
+</section>
+<section class="level2" id="lo-que-necesitas-en-el-ordenador">
+<h2 class="">Lo que necesitas en el ordenador</h2>
+<table class="caption-top table tabla-datos">
+<thead>
+<tr class="header">
+<th>Para…</th>
+<th>Herramienta</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bloques (ESO)</td>
+<td><strong>ACECode</strong> (gratis; Windows, macOS, Linux) · <a class="uri" href="https://acebott.com/software">https://acebott.com/software</a> · también en línea</td>
+<td>Placa «ESP32» y extensión <strong>«módulo 9 en 1»</strong>. Modo <em>en línea</em> (se ejecuta desde el ordenador) y modo <em>carga</em> (se graba en la placa y funciona sola)</td>
+</tr>
+<tr class="even">
+<td>Texto C++ (Bachillerato)</td>
+<td><strong>Arduino IDE 2</strong></td>
+<td>Gestor de placas: paquete <strong>esp32</strong> de Espressif; placa <em>ESP32 Dev Module</em>. En Windows/macOS, driver <strong>CH340</strong></td>
+</tr>
+</tbody>
+</table>
+<div class="marco marco-teoria"><p class="marco-titulo">En el aula 37</p>
+<p>Arduino IDE 2 con el paquete ESP32 está <strong>instalado y probado</strong>. ACECode está pendiente de comprobar en esos equipos: pregunta a la coordinación antes de planificar con bloques. Para descargar placas o librerías desde el aula 37 hay que configurar el proxy del centro (<code>192.168.10.200:3128</code>, en Preferencias → Red).</p>
+</div>
+</section>
+<section class="level2" id="puesta-en-marcha-tu-primera-vez-20-minutos">
+<h2 class="">Puesta en marcha: tu primera vez (20 minutos)</h2>
+<p><strong>Con Arduino IDE (comprobado):</strong></p>
+<ol type="1">
+<li>Con la placa <strong>desenchufada</strong>, pincha el shield encima con los pines bien alineados. Interruptor del shield en <strong>ON</strong>.</li>
+<li>Conecta el cable USB-B al ordenador. En Arduino IDE elige la placa <strong>ESP32 Dev Module</strong> y el puerto que aparece.</li>
+<li>Carga este programa de prueba: enciende y apaga el LED1 (GPIO 18) cada segundo.</li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode cpp code-with-copy"><code class="sourceCode cpp"><span id="cb1-1"><a aria-hidden="true" href="#cb1-1" tabindex="-1"></a><span class="dt">void</span> setup<span class="op">()</span> <span class="op">{</span></span>
+<span id="cb1-2"><a aria-hidden="true" href="#cb1-2" tabindex="-1"></a>  pinMode<span class="op">(</span><span class="dv">18</span><span class="op">,</span> OUTPUT<span class="op">);</span>   <span class="co">// LED1 azul del shield</span></span>
+<span id="cb1-3"><a aria-hidden="true" href="#cb1-3" tabindex="-1"></a><span class="op">}</span></span>
+<span id="cb1-4"><a aria-hidden="true" href="#cb1-4" tabindex="-1"></a><span class="dt">void</span> loop<span class="op">()</span> <span class="op">{</span></span>
+<span id="cb1-5"><a aria-hidden="true" href="#cb1-5" tabindex="-1"></a>  digitalWrite<span class="op">(</span><span class="dv">18</span><span class="op">,</span> HIGH<span class="op">);</span></span>
+<span id="cb1-6"><a aria-hidden="true" href="#cb1-6" tabindex="-1"></a>  delay<span class="op">(</span><span class="dv">1000</span><span class="op">);</span></span>
+<span id="cb1-7"><a aria-hidden="true" href="#cb1-7" tabindex="-1"></a>  digitalWrite<span class="op">(</span><span class="dv">18</span><span class="op">,</span> LOW<span class="op">);</span></span>
+<span id="cb1-8"><a aria-hidden="true" href="#cb1-8" tabindex="-1"></a>  delay<span class="op">(</span><span class="dv">1000</span><span class="op">);</span></span>
+<span id="cb1-9"><a aria-hidden="true" href="#cb1-9" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></div>
+<ol start="4" type="1">
+<li>Si parpadea, todo funciona. Para ver datos, usa el <strong>monitor serie a 115200 baudios</strong>.</li>
+</ol>
+<p><strong>Con ACECode (bloques):</strong> placa ESP32 → botón de conexión serie → puerto → añadir la extensión «módulo 9 en 1» → bloque «LED1 encendido / esperar 1 s / apagado». En <strong>modo en línea</strong> se ejecuta al hacer clic; en <strong>modo carga</strong>, «Subir al dispositivo» y la placa funciona sola.</p>
+</section>
+<section class="level2" id="tu-primera-sesión-con-el-alumnado">
+<h2 class="">Tu primera sesión con el alumnado</h2>
+<p>Progresión que funciona:</p>
+<ol type="1">
+<li><strong>LED y pulsador</strong> (encender LED1 con SW1).</li>
+<li><strong>Zumbador y potenciómetro</strong> (el potenciómetro cambia el tono).</li>
+<li><strong>Temperatura y luz al monitor serie.</strong></li>
+<li><strong>DHT11 y pantalla OLED</strong> (la pantalla está en el <a href="kit-de-sensores-para-microbit.html">kit de sensores</a>).</li>
+<li><strong>Wifi:</strong> la placa crea su propia red y muestra la temperatura en una página que se abre con el móvil.</li>
+<li><strong>Mando de infrarrojos.</strong></li>
+</ol>
+<p>Guarda los programas en Classroom o Moodle, no en el ordenador del aula.</p>
+</section>
+<section class="level2" id="seguridad-y-cuidado">
+<h2 class="">Seguridad y cuidado</h2>
+<ul>
+<li>Los pines de la ESP32 trabajan a <strong>3,3 V</strong>: no metas 5 V por una entrada. El interruptor 3,3 V / 5 V de la placa fija la tensión de los puertos de sensores: déjalo en <strong>3,3 V</strong> salvo que un módulo pida 5 V.</li>
+<li>Alimentación: USB del ordenador o <strong>jack de 7 a 12 V</strong> (obligatorio con servos o motores). Nunca más de 12 V.</li>
+<li><strong>Pon y quita el shield siempre desenchufado.</strong> Un pin doblado deja la placa inservible.</li>
+<li>Wifi: la placa solo ve redes de 2,4 GHz y sin portal de acceso. En clase, mejor que <strong>la propia ESP32 cree su red</strong> o usar el móvil del docente.</li>
+</ul>
+</section>
+<section class="level2" id="si-algo-falla">
+<h2 class="">Si algo falla</h2>
+<table class="caption-top table tabla-datos">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Síntoma</th>
+<th>Causa probable</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>No aparece el puerto</td>
+<td>Falta el driver CH340, cable solo de carga o (Linux) sin permiso de puerto serie</td>
+<td>Instalar el driver; cambiar de cable; pedir a la coordinación que dé permiso (<code>dialout</code>)</td>
+</tr>
+<tr class="even">
+<td>«Failed to connect to ESP32» al subir</td>
+<td>La placa no entra en modo de programación</td>
+<td>Mantener pulsado <strong>BOOT</strong> al empezar la subida</td>
+</tr>
+<tr class="odd">
+<td>Sube pero no hace nada</td>
+<td>Pin equivocado o interruptor del shield apagado</td>
+<td>Revisar el mapa del shield; interruptor en ON</td>
+</tr>
+<tr class="even">
+<td>No hay LED integrado que parpadee</td>
+<td>La placa no tiene LED de usuario</td>
+<td>Usar LED1 o LED2 del shield (GPIO 18 o 19). No usar <code>LED_BUILTIN</code></td>
+</tr>
+<tr class="odd">
+<td>Lecturas analógicas a 0 o raras con wifi</td>
+<td>Los pines ADC2 (por ejemplo, el del potenciómetro) no leen con wifi activo</td>
+<td>En proyectos wifi, usar entradas ADC1 (GPIO 32-39)</td>
+</tr>
+<tr class="even">
+<td>Se reinicia sola</td>
+<td>Poca potencia por USB (servos)</td>
+<td>Alimentar por el jack</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="level2" id="ideas-para-el-aula">
+<h2 class="">Ideas para el aula</h2>
+<section class="level3" id="smart-lab-reacciones-químicas-con-datos">
+<h3 class="">Smart Lab: reacciones químicas con datos</h3>
+<p><strong>Física y Química · 3.º ESO · 2 sesiones</strong> · <em>adaptada del curso CTRL + ALT + FUTURO</em></p>
+<ul>
+<li><strong>Reto:</strong> comprobar si una reacción libera o absorbe calor <strong>con datos</strong>, no con la mano.</li>
+<li><strong>Qué hacen:</strong> diseñan el experimento, predicen la forma de la gráfica, registran la temperatura con el sensor (LM35 del shield o una sonda) cada pocos segundos y la representan.</li>
+<li><strong>Adaptación del centro:</strong> el curso propone enviar los datos «a la nube» sin decir a qué servicio. Para no depender de cuentas, la ESP32 puede <strong>crear su propia red wifi y servir una página</strong> con la temperatura, o enviar los datos por el monitor serie y copiarlos a una hoja de cálculo.</li>
+<li><strong>Vinculación curricular (según el curso):</strong> FyQ · CE2, CE3, CE4, CE5 · CEv 2.1, 3.1, 4.1, 4.2, 5.1 · SB FYQ.3.A.2-5, FYQ.3.E.1, FYQ.3.E.3.</li>
+</ul>
+</section>
+<section class="level3" id="termómetro-wifi-del-aula">
+<h3 class="">Termómetro wifi del aula</h3>
+<p><strong>Tecnología, Digitalización · 4.º ESO · 2-3 sesiones</strong> · <em>propuesta del centro</em></p>
+<ul>
+<li><strong>Qué hacen:</strong> programan la ESP32 para leer temperatura y humedad (DHT11) y mostrarlas en una página web que se consulta desde el móvil conectado a la red de la placa. Ampliación: aviso con el LED RGB si se supera un valor; registro cada minuto.</li>
+<li><strong>Lo que aprenden:</strong> qué es un servidor web, una dirección IP y una red; diferencia entre leer un dato y publicarlo.</li>
+<li><strong>Vinculación curricular:</strong> a concretar con tu programación (sistemas de control, internet de las cosas).</li>
+</ul>
+</section>
+</section>
+<section class="level2" id="vídeos">
+<h2 class="">Vídeos</h2>
+<p>
+<iframe allowfullscreen="" frameborder="0" height="315" loading="lazy" src="https://www.youtube-nocookie.com/embed/PaKaEcGF0iY" title="Placa ESP32 Plus Acebott: puesta en marcha" width="560">
+</iframe>
+</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=PaKaEcGF0iY">Placa ESP32 Plus Acebott (Junta de Andalucía): puesta en marcha</a> — IES Monterroso · 13 min · español. <strong>Es la misma placa de la dotación.</strong></li>
+<li><a href="https://www.youtube.com/watch?v=ndSXOJn6KwQ">Learn ACECode Blockly: guía para principiantes</a> — ACEBOTT · 4 min · inglés.</li>
+<li><a href="https://www.youtube.com/watch?v=JTya9XxxCcg">How to program on ACECode web and software</a> — ACEBOTT · 2 min · inglés.</li>
+</ul>
+</section>
+<section class="level2" id="para-saber-más">
+<h2 class="">Para saber más</h2>
+<ul>
+<li>Documentación de la ESP32 Plus (instalación en Arduino IDE, driver, pines, ejemplos): <a class="uri" href="https://acebott.com/?p=17167">https://acebott.com/?p=17167</a></li>
+<li>ACECode y tutoriales en español: <a class="uri" href="https://acebott.com/es/docs/getting-started-with-acecode">https://acebott.com/es/docs/getting-started-with-acecode</a></li>
+<li>Fichas técnicas de la dotación: <a href="https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/04/L3P07-Placa-desarrollo-avanzada-IoT.pdf">L3P07 Placa avanzada IoT</a> · <a href="https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/04/L3P08-Modulo-expansion-prototipado.pdf">L3P08 Módulo de expansión</a></li>
+</ul>
+</section></div>
+</div></article>
+</div></main>
+<div class="nav-buttons"><a href="robot-maqueen-plus-v2.html" class="nav-button nav-button-left"><span>Anterior</span></a><a href="echidna-black-v2.html" class="nav-button nav-button-right"><span>Siguiente</span></a></div>
+<footer id="siteFooter"><div id="siteFooterContent">
+<div id="packageLicense" class="cc cc-by-sa"><p><span class="license-label">Licencia: </span>
+<a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">Creative Commons: Reconocimiento - compartir igual 4.0</a></p></div>
+</div></footer>
+</div>
+</body></html>

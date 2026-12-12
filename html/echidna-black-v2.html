@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4 (qmd-a-elpx)">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echidna Black V2 – Escuela 4.0 en el Majuelo</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Escuela 4.0 en el Majuelo">
+<script>document.querySelector("html").classList.add("js");</script>
+<script src="../libs/jquery/jquery.min.js"> </script>
+<script src="../libs/common_i18n.js"> </script>
+<script src="../libs/common.js"> </script>
+<script src="../libs/exe_export.js"> </script>
+<script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script>
+<link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css">
+<script src="../theme/style.js"> </script>
+<link rel="stylesheet" href="../theme/style.css">
+<link rel="stylesheet" href="../theme/zzz-majuelo.css">
+<!-- MathJax: unicamente el motor local de eXe 4 (v3, SVG). Config (delimitadores
+     + extensiones incl. enclose) via libs/common.js. Sin motor remoto heredado. -->
+<script src="../libs/exe_math/tex-mml-svg.js" id="MathJax-script"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><nav id="siteNav"><ul>
+<li class=""><a href="../index.html" class=" main-node no-ch">Bienvenida</a></li>
+<li class=""><a href="../html/microbit-go.html" class=" no-ch">micro:bit GO</a></li>
+<li class=""><a href="../html/kit-de-sensores-para-microbit.html" class=" no-ch">Kit de sensores para micro:bit</a></li>
+<li class=""><a href="../html/robot-maqueen-plus-v2.html" class=" no-ch">Robot Maqueen Plus V2</a></li>
+<li class=""><a href="../html/esp32-plus-shield-de-sensores.html" class=" no-ch">ESP32 Plus + shield de sensores</a></li>
+<li class="active"><a href="../html/echidna-black-v2.html" class="active no-ch">Echidna Black V2</a></li>
+<li class=""><a href="../html/kit-e-textiles-halopanel.html" class=" no-ch">Kit e-Textiles (HaloPanel)</a></li>
+<li class=""><a href="../html/impresora-3d-bambu-lab-p1s.html" class=" no-ch">Impresora 3D Bambu Lab P1S</a></li>
+<li class=""><a href="../html/cortadora-laser-creality-falcon2-pro.html" class=" no-ch">Cortadora láser Creality Falcon2 Pro</a></li>
+<li class=""><a href="../html/ideas-por-materia.html" class=" no-ch">Ideas por materia</a></li>
+<li class=""><a href="../html/creditos-y-licencias.html" class=" no-ch">Créditos y licencias</a></li>
+</ul></nav><main id="page-echidna-black-v2" class="page">
+<header class="main-header">
+<div class="package-header"><p class="package-title">Escuela 4.0 en el Majuelo</p></div>
+<div class="page-header"><h1 class="page-title">Echidna Black V2</h1></div>
+</header>
+<div id="page-content-page-echidna-black-v2" class="page-content">
+<article class="box no-header"><div class="box-content">
+<div class="idevice_node text" data-idevice-type="text"><div class="marco marco-nota"><p class="marco-titulo">En resumen</p>
+<ul>
+<li><strong>Qué es:</strong> una placa española de <strong>hardware libre</strong> que lo trae <strong>todo soldado</strong>: pulsadores, joystick, acelerómetro, sensores de luz y temperatura, micrófono, semáforo de LED, LED RGB, zumbador y 8 pads «tipo Makey Makey» para pinzas de cocodrilo. <strong>No hay que cablear nada.</strong></li>
+<li><strong>Lo mejor:</strong> con <strong>EchidnaML</strong> se programa por bloques (como Scratch) y se <strong>entrena inteligencia artificial</strong> (texto, imágenes, números) que luego mueve la placa. Todo en el propio ordenador, <strong>sin cuentas</strong>.</li>
+<li><strong>Para quién:</strong> Computación y Robótica, y cualquier materia que quiera trabajar la IA o hacer instrumentos (Música), juegos o semáforos sin electrónica.</li>
+<li><strong>Tiempo para empezar:</strong> 10 minutos (si EchidnaML ya está instalado).</li>
+<li><strong>Unidades:</strong> 30 placas (<code>ECH-01</code> a <code>ECH-30</code>), cada una con su cable USB-C. Almacén del aula 37, mueble blanco.</li>
+</ul>
+</div>
+<section class="level2" id="qué-es-y-qué-puedes-hacer-con-ella">
+<h2 class="">Qué es y qué puedes hacer con ella</h2>
+<p>Se maneja desde <strong>EchidnaML</strong>, un programa de escritorio que reúne dos herramientas:</p>
+<ul>
+<li><strong>EchidnaBlocks:</strong> un Scratch con bloques para la placa (LED, sonido, sensores) y para usar modelos de IA.</li>
+<li><strong>LearningML:</strong> para crear modelos que <strong>clasifican textos, imágenes o números</strong> a partir de ejemplos.</li>
+</ul>
+<p>El trabajo con IA sigue siempre cuatro fases: <strong>entrenar</strong> (crear clases y añadir ejemplos) → <strong>aprender</strong> (el programa genera el modelo) → <strong>probar</strong> con ejemplos nuevos → <strong>usar</strong> el modelo en EchidnaBlocks para que la placa reaccione. Si falla, se vuelve a los ejemplos.</p>
+</section>
+<section class="level2" id="qué-te-llevas-en-préstamo">
+<h2 class="">Qué te llevas en préstamo</h2>
+<p>Una caja por placa, con su <strong>cable USB-C</strong>. Una placa por pareja o por equipo de cuatro (en las actividades de IA). Para imágenes hace falta un ordenador con <strong>cámara</strong>.</p>
+</section>
+<section class="level2" id="lo-que-necesitas-en-el-ordenador">
+<h2 class="">Lo que necesitas en el ordenador</h2>
+<table class="caption-top table tabla-datos">
+<thead>
+<tr class="header">
+<th>Para…</th>
+<th>Herramienta</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bloques + IA</td>
+<td><strong>EchidnaML</strong> · <a class="uri" href="https://echidna.es/a-programar/echidnaml/">https://echidna.es/a-programar/echidnaml/</a></td>
+<td>Gratis. Windows, macOS y Linux (Debian 64 bits). No funciona en tabletas ni Chromebook</td>
+</tr>
+<tr class="even">
+<td>Solo IA, sin placa</td>
+<td>LearningML en línea · <a class="uri" href="https://web.learningml.org/">https://web.learningml.org/</a></td>
+<td>Si no se puede instalar nada</td>
+</tr>
+</tbody>
+</table>
+<div class="marco marco-formula"><p class="marco-titulo">Antes de planificar</p>
+<p>EchidnaML hay que <strong>instalarlo y probarlo</strong> en los ordenadores donde vayas a trabajar. En el aula 37 lo comprueba la coordinación. <strong>No uses Arduino IDE ni mBlock con estas placas en ESO</strong>: al subir otro programa se borra el firmware que necesita EchidnaML y la placa deja de verse.</p>
+</div>
+</section>
+<section class="level2" id="puesta-en-marcha-tu-primera-vez-10-minutos">
+<h2 class="">Puesta en marcha: tu primera vez (10 minutos)</h2>
+<ol type="1">
+<li><strong>Conecta la placa por USB-C antes de abrir EchidnaML.</strong> En la pantalla de inicio debe aparecer «conectada» con su puerto.</li>
+<li>Abre <strong>EchidnaBlocks</strong> y haz el «hola mundo»: encender y apagar el LED verde.</li>
+<li>Prueba los programas del folleto de la placa, que sirven como primera sesión:
+<ul>
+<li><strong>semáforo</strong> (verde → naranja → rojo con esperas);</li>
+<li><strong>zumbador al pulsar</strong> un botón;</li>
+<li><strong>interruptor crepuscular</strong> (si la luz baja de 200, se enciende un LED);</li>
+<li><strong>LED RGB según la temperatura</strong> (azul, verde o rojo);</li>
+<li><strong>piano</strong> con los pads MkMk.</li>
+</ul></li>
+<li>Prueba LearningML: abre desde el inicio un modelo de <strong>texto</strong> con dos clases («enciende» y «apaga»), escribe unos ejemplos, pulsa <em>Aprender</em> y prueba.</li>
+<li>En <em>Archivo → Ejemplos</em> de EchidnaBlocks hay programas para cada componente: cárgalos, pruébalos y modifícalos.</li>
+</ol>
+</section>
+<section class="level2" id="tu-primera-sesión-con-el-alumnado">
+<h2 class="">Tu primera sesión con el alumnado</h2>
+<ol type="1">
+<li>Placa conectada <strong>antes</strong> de abrir el programa (si se reconecta con el programa abierto se puede perder el trabajo).</li>
+<li>Interruptor de modo: <strong>Sensores</strong> (para leer luz, temperatura, acelerómetro…) o <strong>MkMk</strong> (los 8 pads funcionan como teclas; se enciende el LED rojo).</li>
+<li>Progresión: programas del folleto → el joystick mueve un personaje → inclinar la placa → piano con plastilina → <strong>IA de texto</strong> (un asistente que enciende luces) → <strong>IA de imágenes</strong> con la cámara → IA con números del acelerómetro.</li>
+<li>Guardar proyectos (<code>.sb3</code>) y modelos (<code>.json</code>) en Classroom o Moodle.</li>
+</ol>
+</section>
+<section class="level2" id="seguridad-y-protección-de-datos">
+<h2 class="">Seguridad y protección de datos</h2>
+<ul>
+<li>Alimentación por USB-C. Con el jumper en 5 V, nada que consuma mucho (un microservo pequeño vale; motores, no).</li>
+<li>Pads MkMk: solo objetos conductores a baja tensión (plastilina, fruta, papel de aluminio, la mano). Nunca enchufes ni pilas.</li>
+<li>La placa va sin carcasa: sujétala por los bordes.</li>
+<li><strong>IA y datos:</strong> LearningML entrena en el propio ordenador, sin cuentas ni envío de datos. Aun así: <strong>entrenar solo con objetos</strong>, nunca con caras, voces ni escritura de alumnos; comprobar que no sale nadie en la cámara; <strong>borrar los ejemplos</strong> al terminar.</li>
+</ul>
+</section>
+<section class="level2" id="si-algo-falla">
+<h2 class="">Si algo falla</h2>
+<table class="caption-top table tabla-datos">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Síntoma</th>
+<th>Causa probable</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>EchidnaML no detecta la placa</td>
+<td>Falta driver (Windows/macOS) o permiso de puerto (Linux)</td>
+<td>Avisar a la coordinación</td>
+</tr>
+<tr class="even">
+<td>Antes la detectaba y ahora no</td>
+<td>Se usó con Arduino IDE o mBlock y se borró el firmware</td>
+<td>La coordinación lo reinstala (StandardFirmata)</td>
+</tr>
+<tr class="odd">
+<td>Los pads no responden</td>
+<td>Interruptor en Sensores</td>
+<td>Pasar a MkMk (LED rojo)</td>
+</tr>
+<tr class="even">
+<td>Sensores con valores fijos</td>
+<td>Interruptor en MkMk</td>
+<td>Pasar a Sensores</td>
+</tr>
+<tr class="odd">
+<td>El LED no cambia con la IA</td>
+<td>El nombre de la clase no coincide (tildes, mayúsculas)</td>
+<td>Escribir la clase igual en LearningML y en el bloque</td>
+</tr>
+<tr class="even">
+<td>El modelo acierta poco</td>
+<td>Pocos ejemplos, poco variados o descompensados</td>
+<td>10-15 ejemplos por clase, variados, y en número parecido</td>
+</tr>
+<tr class="odd">
+<td>La cámara no se abre</td>
+<td>Permisos del sistema</td>
+<td>Autorizar la cámara a EchidnaML</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="level2" id="ideas-para-el-aula">
+<h2 class="">Ideas para el aula</h2>
+<p>Propuestas adaptadas del curso <em>CTRL + ALT + FUTURO</em> (CEP de Castilleja de la Cuesta y Consejería de Desarrollo Educativo y FP), salvo la última. Vinculación curricular según el curso (Orden de 30 de mayo de 2023). Revísala con tu programación.</p>
+<section class="level3" id="un-clasificador-de-residuos">
+<h3 class="">Un clasificador de residuos</h3>
+<p><strong>Computación y Robótica · 2.º ESO · 1 sesión</strong></p>
+<ul>
+<li><strong>Reto:</strong> un sistema que reconoce con la cámara el tipo de residuo y enciende el LED RGB del color del contenedor (amarillo para plástico, azul para papel).</li>
+<li><strong>Qué hacen:</strong> el docente hace una demostración (dos clases, diez ejemplos de cada una con envases reales, provocar un error). Después, en equipos de cuatro con roles que rotan (datos, programación, verificación, portavoz): <strong>ronda 1</strong>, reproducir el modelo y probarlo con diez objetos nuevos; <strong>ronda 2</strong>, añadir «vidrio»; <strong>ronda 3</strong>, entrenar con datos desequilibrados y comparar aciertos.</li>
+<li><strong>Programa base:</strong> <em>al pulsar la bandera: activar cámara; por siempre: si clasificar imagen = plástico → LED RGB (255, 255, 0); si no → LED RGB (0, 0, 255); esperar 0,5 s</em>.</li>
+<li><strong>Lo que aprenden:</strong> el modelo acierta cuando lo nuevo se parece a lo que ha visto; corregir una IA es, sobre todo, revisar los datos.</li>
+<li><strong>Vinculación curricular:</strong> CyR · CE3, CE4 · CEv 3.1, 4.2 · SB CYR.2.F.3, CYR.2.H.4, CYR.2.H.5.</li>
+</ul>
+</section>
+<section class="level3" id="cuando-el-modelo-se-equivoca">
+<h3 class="">Cuando el modelo se equivoca</h3>
+<p><strong>Computación y Robótica · 2.º ESO · 1 sesión (después del clasificador)</strong></p>
+<ul>
+<li><strong>Qué hacen:</strong> el docente prepara en sobres tres «recetas» de datos defectuosos: <strong>clases desequilibradas</strong> (20 de plástico y 4 de papel), <strong>un atajo</strong> (todo el plástico fotografiado sobre folio blanco y el papel sobre la mesa) y <strong>ejemplos mal etiquetados</strong>. Cada equipo entrena el modelo de su sobre y otro equipo, sin saber el defecto, lo prueba, formula una hipótesis («el modelo se equivoca porque…»), cambia <strong>una sola cosa</strong> y vuelve a probar.</li>
+<li><strong>Cierre:</strong> «¿Qué pasaría si un modelo con este defecto decidiera sobre personas?».</li>
+<li><strong>Vinculación curricular:</strong> la misma del clasificador de residuos.</li>
+</ul>
+</section>
+<section class="level3" id="clasificar-mensajes-por-su-intención">
+<h3 class="">Clasificar mensajes por su intención</h3>
+<p><strong>Lengua Castellana y Literatura · 1.º ESO · 1 sesión</strong></p>
+<ul>
+<li><strong>Qué hacen:</strong> redactan mensajes cortos que <strong>informan</strong>, <strong>piden</strong> u <strong>opinan</strong> (8-10 por clase, formales e informales), entrenan un modelo de texto, lo prueban con mensajes de otro equipo y hacen que la placa muestre la intención con un color.</li>
+<li><strong>Para pensar:</strong> ¿«Necesito que alguien me ayude» es pedir aunque no lleve interrogación? El modelo se fija en palabras, no entiende; decidir la intención es tarea humana.</li>
+<li><strong>Clave técnica:</strong> nombres de clase sin tildes ni mayúsculas, iguales en LearningML y en los bloques.</li>
+<li><strong>Vinculación curricular:</strong> LCL · CE4 · CEv 4.1, 4.2 · SB LCL.1.B.1, LCL.1.B.3.3.</li>
+</ul>
+</section>
+<section class="level3" id="piano-con-plastilina-o-fruta">
+<h3 class="">Piano con plastilina o fruta</h3>
+<p><strong>Música · cualquier curso · 1 sesión</strong> · <em>propuesta del centro</em></p>
+<ul>
+<li><strong>Qué hacen:</strong> con la placa en modo <strong>MkMk</strong>, conectan hasta 8 objetos conductores con pinzas de cocodrilo y programan una nota para cada pad. Componen y tocan una melodía sencilla.</li>
+<li><strong>Por qué con Echidna:</strong> tiene 8 pads, frente a los 3-4 de la micro:bit.</li>
+<li><strong>Vinculación curricular:</strong> a concretar con tu programación (interpretación y creación con medios digitales).</li>
+</ul>
+</section>
+</section>
+<section class="level2" id="vídeos">
+<h2 class="">Vídeos</h2>
+<p>
+<iframe allowfullscreen="" frameborder="0" height="315" loading="lazy" src="https://www.youtube-nocookie.com/embed/qqdWlWlxeUI" title="Instalación del software Echidna Black 2" width="560">
+</iframe>
+</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=qqdWlWlxeUI">Instalación del software Echidna Black 2</a> — Tutoriales Ave María San Cristóbal · 2 min · español.</li>
+<li><a href="https://www.youtube.com/watch?v=RfIpr2OB8mU">Explicación de la placa Echidna Black 2</a> — Tutoriales Ave María San Cristóbal · 3 min · español.</li>
+<li><a href="https://www.youtube.com/watch?v=wq0qfzDlJ7k">Práctica «Semáforo» con Echidna Black 2</a> — Tutoriales Ave María San Cristóbal · 2 min · español.</li>
+<li><a href="https://www.youtube.com/watch?v=1N8gIUOGDlM">Asistente virtual con Echidna: LearningML</a> — Jorge Lobo · 6 min · español.</li>
+</ul>
+</section>
+<section class="level2" id="para-saber-más">
+<h2 class="">Para saber más</h2>
+<ul>
+<li>La placa: <a class="uri" href="https://echidna.es/hardware/echidnablack/">https://echidna.es/hardware/echidnablack/</a> · EchidnaML: <a class="uri" href="https://echidna.es/a-programar/echidnaml/">https://echidna.es/a-programar/echidnaml/</a></li>
+<li>Curso de CATEDU sobre Echidna (con vídeos y programas): <a class="uri" href="https://libros.catedu.es/books/echidna">https://libros.catedu.es/books/echidna</a></li>
+<li>Manual de LearningML: <a class="uri" href="https://web.learningml.org/">https://web.learningml.org/</a></li>
+<li>Ficha técnica de la dotación: <a href="https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/04/L3P09-PLaca-componentes-IA.pdf">L3P09 Placa con componentes para IA</a></li>
+</ul>
+</section></div>
+</div></article>
+</div></main>
+<div class="nav-buttons"><a href="esp32-plus-shield-de-sensores.html" class="nav-button nav-button-left"><span>Anterior</span></a><a href="kit-e-textiles-halopanel.html" class="nav-button nav-button-right"><span>Siguiente</span></a></div>
+<footer id="siteFooter"><div id="siteFooterContent">
+<div id="packageLicense" class="cc cc-by-sa"><p><span class="license-label">Licencia: </span>
+<a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">Creative Commons: Reconocimiento - compartir igual 4.0</a></p></div>
+</div></footer>
+</div>
+</body></html>

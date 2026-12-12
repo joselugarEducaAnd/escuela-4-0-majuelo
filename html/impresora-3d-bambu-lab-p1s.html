@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4 (qmd-a-elpx)">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impresora 3D Bambu Lab P1S – Escuela 4.0 en el Majuelo</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Escuela 4.0 en el Majuelo">
+<script>document.querySelector("html").classList.add("js");</script>
+<script src="../libs/jquery/jquery.min.js"> </script>
+<script src="../libs/common_i18n.js"> </script>
+<script src="../libs/common.js"> </script>
+<script src="../libs/exe_export.js"> </script>
+<script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script>
+<link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css">
+<script src="../theme/style.js"> </script>
+<link rel="stylesheet" href="../theme/style.css">
+<link rel="stylesheet" href="../theme/zzz-majuelo.css">
+<!-- MathJax: unicamente el motor local de eXe 4 (v3, SVG). Config (delimitadores
+     + extensiones incl. enclose) via libs/common.js. Sin motor remoto heredado. -->
+<script src="../libs/exe_math/tex-mml-svg.js" id="MathJax-script"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><nav id="siteNav"><ul>
+<li class=""><a href="../index.html" class=" main-node no-ch">Bienvenida</a></li>
+<li class=""><a href="../html/microbit-go.html" class=" no-ch">micro:bit GO</a></li>
+<li class=""><a href="../html/kit-de-sensores-para-microbit.html" class=" no-ch">Kit de sensores para micro:bit</a></li>
+<li class=""><a href="../html/robot-maqueen-plus-v2.html" class=" no-ch">Robot Maqueen Plus V2</a></li>
+<li class=""><a href="../html/esp32-plus-shield-de-sensores.html" class=" no-ch">ESP32 Plus + shield de sensores</a></li>
+<li class=""><a href="../html/echidna-black-v2.html" class=" no-ch">Echidna Black V2</a></li>
+<li class=""><a href="../html/kit-e-textiles-halopanel.html" class=" no-ch">Kit e-Textiles (HaloPanel)</a></li>
+<li class="active"><a href="../html/impresora-3d-bambu-lab-p1s.html" class="active no-ch">Impresora 3D Bambu Lab P1S</a></li>
+<li class=""><a href="../html/cortadora-laser-creality-falcon2-pro.html" class=" no-ch">Cortadora láser Creality Falcon2 Pro</a></li>
+<li class=""><a href="../html/ideas-por-materia.html" class=" no-ch">Ideas por materia</a></li>
+<li class=""><a href="../html/creditos-y-licencias.html" class=" no-ch">Créditos y licencias</a></li>
+</ul></nav><main id="page-impresora-3d-bambu-lab-p1s" class="page">
+<header class="main-header">
+<div class="package-header"><p class="package-title">Escuela 4.0 en el Majuelo</p></div>
+<div class="page-header"><h1 class="page-title">Impresora 3D Bambu Lab P1S</h1></div>
+</header>
+<div id="page-content-page-impresora-3d-bambu-lab-p1s" class="page-content">
+<article class="box no-header"><div class="box-content">
+<div class="idevice_node text" data-idevice-type="text"><div class="marco marco-nota"><p class="marco-titulo">En resumen</p>
+<ul>
+<li><strong>Qué es:</strong> una impresora 3D <strong>cerrada</strong> de filamento con <strong>AMS</strong>, una caja de 4 bobinas que cambia de color sola durante la impresión. Volumen de impresión: 256 × 256 × 256 mm.</li>
+<li><strong>Para quién:</strong> Tecnología, Plástica, Geografía e Historia, Matemáticas… cualquier materia que quiera que el alumnado <strong>diseñe una pieza que resuelve algo</strong> y la vea hecha.</li>
+<li><strong>Cómo se usa en el centro:</strong> el alumnado <strong>diseña</strong> (Tinkercad u Onshape) y <strong>lamina</strong> (Bambu Studio); el profesorado <strong>lanza la impresión</strong> y la vigila.</li>
+<li><strong>Unidades:</strong> 4 impresoras (<code>IMP-01</code> a <code>IMP-04</code>), con 30 bobinas de PLA y kits de mantenimiento. <strong>No se prestan fuera del taller</strong>: se usan por turnos, con la coordinación.</li>
+</ul>
+</div>
+<div class="marco marco-teoria"><p class="marco-titulo">Guía paso a paso del centro</p>
+<p>El procedimiento completo para preparar una pieza, con capturas de pantalla, está en la guía <strong>«Imprimir en 3D en el taller»</strong>: <a href="https://joselugareducaand.github.io/impresion-3d-majuelo/html/bambu-lab-p1s.html">Imprimir en colores en la Bambu Lab P1S</a>. Esta página no la repite: resume lo que necesitas saber para planificar.</p>
+</div>
+<section class="level2" id="qué-es-y-qué-puedes-hacer-con-ella">
+<h2 class="">Qué es y qué puedes hacer con ella</h2>
+<p>Una impresora 3D de <strong>filamento (FDM)</strong> funde un hilo de plástico (PLA) y lo deposita capa a capa. En clase, el valor está en el <strong>ciclo completo de diseño</strong>: detectar una necesidad, medir, diseñar, fabricar, probar y mejorar. Imprimir figuras descargadas tiene poco valor si el alumnado no toma decisiones de diseño.</p>
+<table class="caption-top table tabla-datos">
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Imprimir objetos sin más</th>
+<th>Diseñar soluciones</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Se imprime un llavero o una figura descargada</td>
+<td>Se diseña una carcasa para proteger una micro:bit</td>
+</tr>
+<tr class="even">
+<td>El foco está en la máquina</td>
+<td>El foco está en la necesidad que resuelve la pieza</td>
+</tr>
+<tr class="odd">
+<td>La pieza está terminada al imprimirse</td>
+<td>La pieza se prueba, se revisa y se mejora</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="level2" id="el-flujo-de-trabajo">
+<h2 class="">El flujo de trabajo</h2>
+<ol type="1">
+<li><strong>Diseñar</strong> en Tinkercad (ESO) u Onshape (Bachillerato), a partir de un boceto con medidas.</li>
+<li><strong>Exportar</strong> a STL, revisando medidas, grosores y holguras.</li>
+<li><strong>Laminar</strong> en <strong>Bambu Studio</strong> (instalado en los ordenadores del aula; no hace falta cuenta): impresora P1S, boquilla de 0,4 mm, PLA Basic, proceso «0.20mm Standard».</li>
+<li><strong>Entregar</strong> el archivo <code>.gcode.3mf</code> al docente, que lo <strong>lanza desde la tarjeta microSD</strong>.</li>
+<li><strong>Revisar</strong> la pieza: ¿encaja? ¿resiste? ¿cumple su función? Y rediseñar.</li>
+</ol>
+</section>
+<section class="level2" id="lo-que-necesitas-en-el-ordenador">
+<h2 class="">Lo que necesitas en el ordenador</h2>
+<table class="caption-top table tabla-datos">
+<thead>
+<tr class="header">
+<th>Para…</th>
+<th>Herramienta</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Diseñar (ESO)</td>
+<td><strong>Tinkercad</strong> · <a class="uri" href="https://www.tinkercad.com">https://www.tinkercad.com</a></td>
+<td>Con <strong>código de clase y alias</strong>, sin datos personales</td>
+</tr>
+<tr class="even">
+<td>Diseñar (Bachillerato)</td>
+<td><strong>Onshape</strong></td>
+<td>Cuentas educativas del alumnado</td>
+</tr>
+<tr class="odd">
+<td>Laminar</td>
+<td><strong>Bambu Studio</strong></td>
+<td>Ya instalado en el aula</td>
+</tr>
+<tr class="even">
+<td>Buscar modelos</td>
+<td>MakerWorld, Printables, Thingiverse</td>
+<td>Solo modelos con licencia que permita el uso educativo; si piden registro, descarga el profesorado</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="level2" id="reglas-de-diseño-que-ahorran-disgustos">
+<h2 class="">Reglas de diseño que ahorran disgustos</h2>
+<ul>
+<li><strong>Holgura:</strong> los huecos, entre 0,3 y 0,5 mm más grandes que lo que alojan; en ejes que giran, 0,4-0,5 mm.</li>
+<li><strong>Paredes</strong> de al menos 2 mm (3 mm en piezas que van a soportar esfuerzo).</li>
+<li>La pieza, <strong>apoyada sobre su cara más plana</strong>; soportes solo donde haya voladizos.</li>
+<li><strong>Tiempos orientativos:</strong> una carcasa pequeña, 30-60 minutos; una réplica de 8-10 cm, 1-3 horas. Planifica la cola de impresión: recoge los archivos al final de la sesión.</li>
+<li>En piezas de <strong>dos colores</strong>, quita la torre de purga (lo explica la guía del centro).</li>
+</ul>
+</section>
+<section class="level2" id="seguridad">
+<h2 class="">Seguridad</h2>
+<ul>
+<li><strong>Nivel 2: con supervisión.</strong> El alumnado diseña, lamina y retira piezas; no manipula el cabezal ni el AMS por dentro.</li>
+<li><strong>La boquilla llega a unos 220 °C y la cama a unos 55 °C</strong> con PLA: no tocar durante ni justo después de imprimir. Puerta cerrada mientras funciona.</li>
+<li><strong>Solo PLA</strong> en el aula.</li>
+<li>Espera a que la cama se enfríe: la pieza se despega casi sola al flexionar la placa. Nada de hacer palanca con metal dentro de la impresora.</li>
+<li>El mantenimiento (boquilla, filamento, limpieza) lo hace la coordinación con el kit.</li>
+</ul>
+</section>
+<section class="level2" id="si-algo-falla">
+<h2 class="">Si algo falla</h2>
+<table class="caption-top table tabla-datos">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Síntoma</th>
+<th>Causa probable</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>La pieza no encaja o entra forzada</td>
+<td>Hueco diseñado con la medida exacta</td>
+<td>Ampliar el hueco 0,3-0,5 mm y probar con una pieza pequeña</td>
+</tr>
+<tr class="even">
+<td>La primera capa no se pega</td>
+<td>Placa sucia o pieza mal apoyada</td>
+<td>Cancelar; limpiar la placa; apoyar la pieza en su cara plana</td>
+</tr>
+<tr class="odd">
+<td>La pieza se rompe al probarla</td>
+<td>Paredes finas o capas orientadas en la dirección del esfuerzo</td>
+<td>Más grosor y relleno; cambiar la orientación en el laminador</td>
+</tr>
+<tr class="even">
+<td>Salen detalles rotos o muchos soportes</td>
+<td>Escala demasiado pequeña u orientación inadecuada</td>
+<td>Aumentar el tamaño; apoyar en la cara más plana</td>
+</tr>
+<tr class="odd">
+<td>El modelo descargado da errores</td>
+<td>Malla con huecos</td>
+<td>Reparación automática del laminador u otro modelo</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="level2" id="ideas-para-el-aula">
+<h2 class="">Ideas para el aula</h2>
+<p>Propuestas adaptadas del curso <em>CTRL + ALT + FUTURO</em> (CEP de Castilleja de la Cuesta y Consejería de Desarrollo Educativo y FP), salvo la última. Vinculación curricular según el curso (Orden de 30 de mayo de 2023). Revísala con tu programación.</p>
+<section class="level3" id="una-pieza-para-el-proyecto">
+<h3 class="">Una pieza para el proyecto</h3>
+<p><strong>Tecnología y Digitalización, Plástica · 3.º ESO · 1 sesión + impresión + 1 de revisión</strong></p>
+<ul>
+<li><strong>Reto:</strong> «Diseña una pieza que resuelva una necesidad del proyecto» (un soporte, una carcasa).</li>
+<li><strong>Qué hacen:</strong> por parejas, miden y bocetan, modelan en Tinkercad, laminan, y en la sesión siguiente comprueban el encaje y rediseñan.</li>
+<li><strong>Ejemplo resuelto:</strong> carcasa abierta para una micro:bit (52 × 42 mm): caja de 57 × 47 × 12 mm, hueco de 53 × 43 mm elevado 2 mm, alinear y agrupar, exportar a STL.</li>
+<li><strong>Sin ordenador antes:</strong> hacer el desarrollo plano en cartulina y montarlo alrededor del objeto.</li>
+<li><strong>Vinculación curricular:</strong> TyD · CE2, CE3 · CEv 2.1, 2.2, 3.1 · SB TYD.3.B.1, TYD.3.B.2, TYD.3.A.4 — EPVA · CE7 · CEv 7.2 · SB EPV.3.C.1, EPV.3.E.4.</li>
+</ul>
+</section>
+<section class="level3" id="reconstruir-un-mecanismo-histórico">
+<h3 class="">Reconstruir un mecanismo histórico</h3>
+<p><strong>Geografía e Historia, Tecnología, Lengua (opción en inglés) · 2.º ESO · 2 sesiones + impresión</strong></p>
+<ul>
+<li><strong>Qué hacen:</strong> investigan un mecanismo del pasado (polea, palanca, catapulta, molino), lo modelan simplificado y a escala, lo fabrican, comprueban que funciona y explican cómo funcionaba y qué supuso en su época.</li>
+<li><strong>Ejemplo resuelto:</strong> grúa de polea: base, mástil y brazo; rueda con garganta; eje con 0,4 mm de holgura.</li>
+<li><strong>Vinculación curricular:</strong> GeH · CE1 · CEv 1.2 · SB GEH.2.B.1, GEH.2.B.2 — TyD · CE2, CE3, CE4 · CEv 2.1, 3.1, 4.1 · SB TYD.2.A.1, TYD.2.A.5, TYD.2.B.2 — LCL · CE3, CE5 · CEv 3.1, 5.1 · SB LCL.2.B.2.1, LCL.2.B.3.3, LCL.2.B.3.5 — LEX (opcional) · CE2 · CEv 2.1 · SB LEX.2.A.4, LEX.2.A.7.</li>
+</ul>
+</section>
+<section class="level3" id="patrimonio-en-3d-réplica-e-interpretación">
+<h3 class="">Patrimonio en 3D: réplica e interpretación</h3>
+<p><strong>Geografía e Historia, Tecnología, Lengua (opción en inglés) · 2.º ESO · 2 sesiones + impresión</strong></p>
+<ul>
+<li><strong>Qué hacen:</strong> eligen una pieza del patrimonio (un capitel, una vasija), obtienen el modelo de un repositorio de museo <strong>con licencia que permita su uso</strong>, lo preparan (escala de 8-10 cm, base plana) y redactan su <strong>cartela</strong>: qué es, época, función, valor y créditos del modelo. Montan una pequeña exposición, si quieren bilingüe.</li>
+<li><strong>Vinculación curricular:</strong> GeH · CE7 · CEv 7.4 · SB GEH.2.B.15, GEH.2.C.7 — TyD · CE3, CE4 · CEv 3.1, 4.1 · SB TYD.2.A.4, TYD.2.B.2 — LCL · CE5 · CEv 5.1 · SB LCL.2.B.3.5, LCL.2.B.3.6 — LEX (opcional) · CE2 · CEv 2.2 · SB LEX.2.A.4, LEX.2.A.7.</li>
+</ul>
+</section>
+<section class="level3" id="fractales-en-dos-colores">
+<h3 class="">Fractales en dos colores</h3>
+<p><strong>Matemáticas · cualquier curso · proyecto</strong> · <em>experiencia del centro, curso 2026-27</em></p>
+<ul>
+<li>El departamento de Matemáticas montó una <strong>exposición de fractales</strong> con piezas impresas en la P1S: placa de un color y fractal en relieve de otro. El procedimiento para imprimir en dos colores está en la <a href="https://joselugareducaand.github.io/impresion-3d-majuelo/html/bambu-lab-p1s.html">guía del centro</a>.</li>
+</ul>
+</section>
+</section>
+<section class="level2" id="vídeos">
+<h2 class="">Vídeos</h2>
+<p>
+<iframe allowfullscreen="" frameborder="0" height="315" loading="lazy" src="https://www.youtube-nocookie.com/embed/eNhqLIwGy44" title="Bambu Studio: guía básica" width="560">
+</iframe>
+</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=eNhqLIwGy44">Bambu Studio: guía básica</a> — Lucas 3D · 15 min · español.</li>
+<li><a href="https://www.youtube.com/watch?v=Zp8Yp7GXes0">Cómo diseñar un llavero en Tinkercad e imprimirlo con Bambu Studio</a> — Belén Vigo · 8 min · español.</li>
+<li><a href="https://www.youtube.com/watch?v=csvBRWfgf1I">Cómo usar Tinkercad: diseño 3D para principiantes</a> — El Rincón de Primaria · 9 min · español.</li>
+<li><a href="https://www.youtube.com/watch?v=fNz-9jZJ9ZQ">Bambu Lab P1S Combo: desembalaje oficial</a> — Bambu Lab · 5 min (para quien monte la impresora).</li>
+</ul>
+</section>
+<section class="level2" id="para-saber-más">
+<h2 class="">Para saber más</h2>
+<ul>
+<li>Guía del centro: <a href="https://joselugareducaand.github.io/impresion-3d-majuelo/">Imprimir en 3D en el taller</a> (Creality K1 y Bambu Lab P1S).</li>
+<li>Wiki oficial de la serie P1: <a class="uri" href="https://wiki.bambulab.com/en/p1">https://wiki.bambulab.com/en/p1</a></li>
+<li>Ficha técnica de la dotación: <a href="https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/04/L3P01-Impresora-3D.pdf">L3P01 Impresora 3D</a></li>
+</ul>
+</section></div>
+</div></article>
+</div></main>
+<div class="nav-buttons"><a href="kit-e-textiles-halopanel.html" class="nav-button nav-button-left"><span>Anterior</span></a><a href="cortadora-laser-creality-falcon2-pro.html" class="nav-button nav-button-right"><span>Siguiente</span></a></div>
+<footer id="siteFooter"><div id="siteFooterContent">
+<div id="packageLicense" class="cc cc-by-sa"><p><span class="license-label">Licencia: </span>
+<a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">Creative Commons: Reconocimiento - compartir igual 4.0</a></p></div>
+</div></footer>
+</div>
+</body></html>

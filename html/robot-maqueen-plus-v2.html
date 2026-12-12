@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4 (qmd-a-elpx)">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robot Maqueen Plus V2 – Escuela 4.0 en el Majuelo</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Escuela 4.0 en el Majuelo">
+<script>document.querySelector("html").classList.add("js");</script>
+<script src="../libs/jquery/jquery.min.js"> </script>
+<script src="../libs/common_i18n.js"> </script>
+<script src="../libs/common.js"> </script>
+<script src="../libs/exe_export.js"> </script>
+<script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script>
+<link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css">
+<script src="../theme/style.js"> </script>
+<link rel="stylesheet" href="../theme/style.css">
+<link rel="stylesheet" href="../theme/zzz-majuelo.css">
+<!-- MathJax: unicamente el motor local de eXe 4 (v3, SVG). Config (delimitadores
+     + extensiones incl. enclose) via libs/common.js. Sin motor remoto heredado. -->
+<script src="../libs/exe_math/tex-mml-svg.js" id="MathJax-script"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><nav id="siteNav"><ul>
+<li class=""><a href="../index.html" class=" main-node no-ch">Bienvenida</a></li>
+<li class=""><a href="../html/microbit-go.html" class=" no-ch">micro:bit GO</a></li>
+<li class=""><a href="../html/kit-de-sensores-para-microbit.html" class=" no-ch">Kit de sensores para micro:bit</a></li>
+<li class="active"><a href="../html/robot-maqueen-plus-v2.html" class="active no-ch">Robot Maqueen Plus V2</a></li>
+<li class=""><a href="../html/esp32-plus-shield-de-sensores.html" class=" no-ch">ESP32 Plus + shield de sensores</a></li>
+<li class=""><a href="../html/echidna-black-v2.html" class=" no-ch">Echidna Black V2</a></li>
+<li class=""><a href="../html/kit-e-textiles-halopanel.html" class=" no-ch">Kit e-Textiles (HaloPanel)</a></li>
+<li class=""><a href="../html/impresora-3d-bambu-lab-p1s.html" class=" no-ch">Impresora 3D Bambu Lab P1S</a></li>
+<li class=""><a href="../html/cortadora-laser-creality-falcon2-pro.html" class=" no-ch">Cortadora láser Creality Falcon2 Pro</a></li>
+<li class=""><a href="../html/ideas-por-materia.html" class=" no-ch">Ideas por materia</a></li>
+<li class=""><a href="../html/creditos-y-licencias.html" class=" no-ch">Créditos y licencias</a></li>
+</ul></nav><main id="page-robot-maqueen-plus-v2" class="page">
+<header class="main-header">
+<div class="package-header"><p class="package-title">Escuela 4.0 en el Majuelo</p></div>
+<div class="page-header"><h1 class="page-title">Robot Maqueen Plus V2</h1></div>
+</header>
+<div id="page-content-page-robot-maqueen-plus-v2" class="page-content">
+<article class="box no-header"><div class="box-content">
+<div class="idevice_node text" data-idevice-type="text"><div class="marco marco-nota"><p class="marco-titulo">En resumen</p>
+<ul>
+<li><strong>Qué es:</strong> un coche robot <strong>ya montado</strong> de DFRobot que se controla con una micro:bit encajada delante. Tiene dos motores, 5 sensores de línea, sensor de ultrasonidos, receptor de infrarrojos, faros, LED de colores y zumbador.</li>
+<li><strong>Para quién:</strong> Matemáticas (ángulos, distancias, figuras), Tecnología (sensores, control), y como excusa para Lengua o Inglés (documentar y presentar el proyecto).</li>
+<li><strong>Tiempo para empezar:</strong> 10 minutos, si ya conoces la <a href="microbit-go.html">micro:bit</a>.</li>
+<li><strong>Unidades:</strong> 30 robots (<code>ROB-01</code> a <code>ROB-30</code>), cada uno con <strong>su propia micro:bit</strong>. Almacén del aula 37, mueble blanco.</li>
+</ul>
+</div>
+<section class="level2" id="qué-es-y-qué-puedes-hacer-con-él">
+<h2 class="">Qué es y qué puedes hacer con él</h2>
+<p>Se programa igual que la micro:bit, en <strong>MakeCode por bloques</strong>, añadiendo la extensión del robot. Con él se trabaja muy bien la relación entre <strong>instrucción y efecto</strong>: el robot hace exactamente lo que se le ha programado, así que el error se ve y obliga a revisar el razonamiento.</p>
+<p>Retos típicos: avanzar y girar, dibujar figuras en el suelo, encender faros y LED, esquivar obstáculos, seguir una línea negra, obedecer a un mando de infrarrojos o a otra micro:bit por radio.</p>
+</section>
+<section class="level2" id="qué-te-llevas-en-préstamo">
+<h2 class="">Qué te llevas en préstamo</h2>
+<p>Cada caja contiene: <strong>robot</strong> con su micro:bit puesta, <strong>batería de litio 18650</strong> (dentro del robot), <strong>cable de carga</strong> y el módulo de ultrasonidos.</p>
+<ul>
+<li>Recomendado <strong>2 alumnos por robot</strong>.</li>
+<li>La micro:bit del robot <strong>se queda en el robot</strong>. Para proyectos solo con micro:bit, usa las sueltas.</li>
+<li>Devuelve el robot <strong>apagado</strong> y en su caja. La carga de las baterías la gestiona la coordinación.</li>
+</ul>
+</section>
+<section class="level2" id="lo-que-necesitas-en-el-ordenador">
+<h2 class="">Lo que necesitas en el ordenador</h2>
+<table class="caption-top table tabla-datos">
+<thead>
+<tr class="header">
+<th>Para…</th>
+<th>Herramienta</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programar</td>
+<td><strong>MakeCode</strong> · <a class="uri" href="https://makecode.microbit.org">https://makecode.microbit.org</a> + extensión <strong>Maqueen Plus V2</strong></td>
+<td><em>Extensiones</em> → buscar «Maqueen Plus V2» o pegar <code>https://github.com/DFRobot/pxt-DFRobot_MaqueenPlus_v20</code></td>
+</tr>
+</tbody>
+</table>
+<div class="marco marco-formula"><p class="marco-titulo">Ojo con la extensión</p>
+<p>La extensión «Maqueen» o «Maqueen Plus» <strong>de la versión 1 no sirve</strong>: los motores y los sensores salen al revés. Usa siempre la <strong>V2</strong>.</p>
+</div>
+</section>
+<section class="level2" id="puesta-en-marcha-tu-primera-vez-10-minutos">
+<h2 class="">Puesta en marcha: tu primera vez (10 minutos)</h2>
+<ol type="1">
+<li>Comprueba que el robot está <strong>cargado</strong> (los 4 LED de batería fijos al cargar por USB).</li>
+<li>Comprueba que la micro:bit está encajada con la <strong>pantalla hacia delante</strong>, hacia los ultrasonidos.</li>
+<li>En MakeCode: <em>Nuevo proyecto</em> → añade la extensión Maqueen Plus V2 → programa: <em>al iniciar: inicializar Maqueen Plus V2</em> · <em>al presionar A: motores adelante a velocidad 100, pausa 1 s, parar</em>.</li>
+<li>Conecta el USB a la micro:bit del robot y descarga el programa (igual que con la <a href="microbit-go.html">micro:bit</a>).</li>
+<li>Desconecta el USB, enciende el interruptor del robot, <strong>déjalo en el suelo</strong> y pulsa A.</li>
+</ol>
+<div class="marco marco-teoria"><p class="marco-titulo">Programar sin que se escape</p>
+<p>Mientras se programa con el USB conectado, pon el robot sobre una caja boca abajo: las ruedas giran en el aire.</p>
+</div>
+</section>
+<section class="level2" id="tu-primera-sesión-con-el-alumnado">
+<h2 class="">Tu primera sesión con el alumnado</h2>
+<p>Secuencia que funciona, una sesión cada paso:</p>
+<ol type="1">
+<li><strong>Mover y girar:</strong> avanzar, parar, girar (mide cuánto tarda en girar 90° en tu suelo).</li>
+<li><strong>Faros y LED de colores.</strong></li>
+<li><strong>Esquivar obstáculos</strong> con los ultrasonidos.</li>
+<li><strong>Calibrar y seguir una línea:</strong> cinta aislante negra de 18 mm sobre cartulina blanca. La calibración se hace con el botón del robot, sobre la propia pista.</li>
+<li><strong>Mando de infrarrojos</strong> o control por radio con otra micro:bit.</li>
+<li><strong>Reto final:</strong> laberinto o circuito.</li>
+</ol>
+</section>
+<section class="level2" id="seguridad-y-cuidado">
+<h2 class="">Seguridad y cuidado</h2>
+<ul>
+<li><strong>Batería de litio 18650:</strong> la carga y la manipula <strong>solo el profesorado</strong>, siempre vigilada; nunca cargando de un día para otro. No se usan baterías golpeadas o hinchadas.</li>
+<li>Apaga el robot cuando no se use.</li>
+<li>Nada de pelo, cordones o dedos cerca de las ruedas en marcha. No forzar las ruedas con el robot encendido.</li>
+<li>La micro:bit se mete y se saca <strong>recta y con el robot apagado</strong>: la ranura es lo primero que se rompe.</li>
+</ul>
+</section>
+<section class="level2" id="si-algo-falla">
+<h2 class="">Si algo falla</h2>
+<table class="caption-top table tabla-datos">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Síntoma</th>
+<th>Causa probable</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Motores al revés o sensores de línea cambiados</td>
+<td>Extensión de la V1</td>
+<td>Quitarla y añadir la <strong>Maqueen Plus V2</strong></td>
+</tr>
+<tr class="even">
+<td>No se mueve, pero la micro:bit funciona</td>
+<td>Interruptor apagado o batería baja</td>
+<td>Encender; avisar para cargar</td>
+</tr>
+<tr class="odd">
+<td>Se mueve a tirones o se reinicia</td>
+<td>Batería baja</td>
+<td>Cargar</td>
+</tr>
+<tr class="even">
+<td>La figura no cierra</td>
+<td>El giro no llega o se pasa de 90°</td>
+<td>Ajustar la pausa del giro en pasos pequeños, en el mismo suelo</td>
+</tr>
+<tr class="odd">
+<td>Sigue la línea mal</td>
+<td>Sin calibrar, sol directo o línea fina</td>
+<td>Calibrar sobre la pista; cinta de 18 mm o más; lejos de ventanas</td>
+</tr>
+<tr class="even">
+<td>La distancia vale 0</td>
+<td>Ultrasonidos sin eco o mal enchufado</td>
+<td>Mostrar la distancia en la pantalla; reenchufar; obstáculos de cara plana</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="level2" id="ideas-para-el-aula">
+<h2 class="">Ideas para el aula</h2>
+<p>Propuestas adaptadas del curso <em>CTRL + ALT + FUTURO</em> (CEP de Castilleja de la Cuesta y Consejería de Desarrollo Educativo y FP). Vinculación curricular según el curso (Orden de 30 de mayo de 2023). Revísala con tu programación.</p>
+<section class="level3" id="el-robot-que-recorre-una-figura">
+<h3 class="">El robot que recorre una figura</h3>
+<p><strong>Matemáticas · 2.º ESO · 1 sesión (2 con otros ángulos)</strong></p>
+<ul>
+<li><strong>Qué hacen:</strong> en papel calculan cuántos pasos y giros necesita el robot para un cuadrado o un triángulo, lo programan con un <strong>bucle</strong> («repetir 4 veces: avanzar un lado y girar 90°»), lo prueban sobre una figura marcada con cinta y ajustan hasta que cierra.</li>
+<li><strong>Roles:</strong> programación, medición en el suelo y registro de ajustes; rotan en cada figura.</li>
+<li><strong>Clave técnica:</strong> antes, <strong>calibrar</strong>: cuántos centímetros avanza en un segundo y cuánto tarda en girar 90° (orientativo: unos 500 ms a velocidad 50). Cambia con el suelo y la batería.</li>
+<li><strong>Sin ordenador antes:</strong> una persona hace de robot sobre una cuadrícula y las demás le dictan «avanza 3», «gira 90° a la derecha».</li>
+<li><strong>Vinculación curricular:</strong> Mat · CE4, CE5, CE7 · CEv 4.1, 5.1, 7.1 · SB MAT.2.D.6.2, MAT.2.C.1.1, MAT.2.B.2.3.</li>
+</ul>
+</section>
+<section class="level3" id="robot-que-esquiva-obstáculos">
+<h3 class="">Robot que esquiva obstáculos</h3>
+<p><strong>Tecnología y Digitalización, Matemáticas · 2.º ESO · 1 sesión</strong></p>
+<ul>
+<li><strong>Qué hacen:</strong> deciden qué distancia es «demasiado cerca» y qué maniobra hará el robot; programan la lectura de ultrasonidos, el umbral y la respuesta (parar y girar) y lo prueban en un circuito con cajas.</li>
+<li><strong>Clave técnica:</strong> un umbral de 10-20 cm es un buen punto de partida; a más velocidad, más umbral. Medir con un transportador el ángulo que sale con cada pausa conecta la maniobra con las matemáticas.</li>
+<li><strong>Vinculación curricular:</strong> TyD · CE5 · CEv 5.1, 5.3 · SB TYD.2.C.1, TYD.2.C.3, TYD.2.C.4 — Mat · CE1, CE5 · CEv 1.2, 5.1 · SB MAT.2.B.2.1, MAT.2.C.2.</li>
+</ul>
+</section>
+<section class="level3" id="la-memoria-del-proyecto">
+<h3 class="">La memoria del proyecto</h3>
+<p><strong>Lengua Castellana y Literatura · 3.º ESO · 2 sesiones</strong></p>
+<ul>
+<li><strong>Qué hacen:</strong> a partir de un proyecto ya hecho (por ejemplo, el robot que recorre una figura) elaboran un <strong>manual de instrucciones</strong> (texto instructivo), una <strong>memoria técnica</strong> (texto expositivo: problema, solución, decisiones, errores y mejoras) y una <strong>exposición oral</strong> de 3-5 minutos con el robot funcionando.</li>
+<li><strong>Sin ordenador antes:</strong> un grupo escribe instrucciones para doblar una figura de papel y otro las sigue al pie de la letra, sin preguntar.</li>
+<li><strong>Vinculación curricular:</strong> LCL · CE3, CE5 · CEv 3.1, 5.1, 5.2 · SB LCL.3.B.2.4, LCL.3.B.3.3, LCL.3.B.3.5, LCL.3.B.4.3.</li>
+</ul>
+</section>
+<section class="level3" id="our-project-in-english">
+<h3 class="">Our project in English</h3>
+<p><strong>Primera Lengua Extranjera (AICLE) · 3.º ESO · 1-2 sesiones</strong></p>
+<ul>
+<li>Igual que la propuesta de la <a href="microbit-go.html">micro:bit</a>, pero con el robot: MakeCode en inglés, glosario de los bloques y presentación <em>What does it do? How does it work?</em> La variante sin ordenador: dar órdenes en inglés a un compañero que hace de robot (<em>move forward, turn left, stop</em>).</li>
+</ul>
+</section>
+</section>
+<section class="level2" id="vídeos">
+<h2 class="">Vídeos</h2>
+<p>
+<iframe allowfullscreen="" frameborder="0" height="315" loading="lazy" src="https://www.youtube-nocookie.com/embed/rmQQdww9u7o" title="Maqueen Plus. Unboxing" width="560">
+</iframe>
+</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=rmQQdww9u7o">Maqueen Plus. Unboxing</a> — Código Escuela 4.0 Extremadura · 4 min · español.</li>
+<li><a href="https://www.youtube.com/watch?v=N5TEG1rABxU">Maqueen Plus. Funcionamiento</a> — Código Escuela 4.0 Extremadura · 3 min · español.</li>
+<li><a href="https://www.youtube.com/watch?v=9L6dAXjjw0M">Crear un proyecto y agregar la extensión Maqueen</a> — Tus Clases Online · 4 min · español.</li>
+</ul>
+</section>
+<section class="level2" id="para-saber-más">
+<h2 class="">Para saber más</h2>
+<ul>
+<li>Wiki oficial del Maqueen Plus V2 (batería 18650), con proyectos guiados: <a class="uri" href="https://wiki.dfrobot.com/mbt0021-en-18650/">https://wiki.dfrobot.com/mbt0021-en-18650/</a></li>
+<li>Curso de iniciación de DFRobot (13 tutoriales): <a class="uri" href="https://learn.dfrobot.com/makelog-313320.html">https://learn.dfrobot.com/makelog-313320.html</a></li>
+<li>Extensión de MakeCode: <a class="uri" href="https://github.com/DFRobot/pxt-DFRobot_MaqueenPlus_v20">https://github.com/DFRobot/pxt-DFRobot_MaqueenPlus_v20</a></li>
+<li>Ficha técnica de la dotación: <a href="https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/04/L3P06-Robot-programable.pdf">L3P06 Robot programable</a></li>
+</ul>
+</section></div>
+</div></article>
+</div></main>
+<div class="nav-buttons"><a href="kit-de-sensores-para-microbit.html" class="nav-button nav-button-left"><span>Anterior</span></a><a href="esp32-plus-shield-de-sensores.html" class="nav-button nav-button-right"><span>Siguiente</span></a></div>
+<footer id="siteFooter"><div id="siteFooterContent">
+<div id="packageLicense" class="cc cc-by-sa"><p><span class="license-label">Licencia: </span>
+<a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">Creative Commons: Reconocimiento - compartir igual 4.0</a></p></div>
+</div></footer>
+</div>
+</body></html>

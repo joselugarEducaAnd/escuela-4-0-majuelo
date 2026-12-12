@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4 (qmd-a-elpx)">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit de sensores para micro:bit – Escuela 4.0 en el Majuelo</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Escuela 4.0 en el Majuelo">
+<script>document.querySelector("html").classList.add("js");</script>
+<script src="../libs/jquery/jquery.min.js"> </script>
+<script src="../libs/common_i18n.js"> </script>
+<script src="../libs/common.js"> </script>
+<script src="../libs/exe_export.js"> </script>
+<script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script>
+<link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css">
+<script src="../theme/style.js"> </script>
+<link rel="stylesheet" href="../theme/style.css">
+<link rel="stylesheet" href="../theme/zzz-majuelo.css">
+<!-- MathJax: unicamente el motor local de eXe 4 (v3, SVG). Config (delimitadores
+     + extensiones incl. enclose) via libs/common.js. Sin motor remoto heredado. -->
+<script src="../libs/exe_math/tex-mml-svg.js" id="MathJax-script"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><nav id="siteNav"><ul>
+<li class=""><a href="../index.html" class=" main-node no-ch">Bienvenida</a></li>
+<li class=""><a href="../html/microbit-go.html" class=" no-ch">micro:bit GO</a></li>
+<li class="active"><a href="../html/kit-de-sensores-para-microbit.html" class="active no-ch">Kit de sensores para micro:bit</a></li>
+<li class=""><a href="../html/robot-maqueen-plus-v2.html" class=" no-ch">Robot Maqueen Plus V2</a></li>
+<li class=""><a href="../html/esp32-plus-shield-de-sensores.html" class=" no-ch">ESP32 Plus + shield de sensores</a></li>
+<li class=""><a href="../html/echidna-black-v2.html" class=" no-ch">Echidna Black V2</a></li>
+<li class=""><a href="../html/kit-e-textiles-halopanel.html" class=" no-ch">Kit e-Textiles (HaloPanel)</a></li>
+<li class=""><a href="../html/impresora-3d-bambu-lab-p1s.html" class=" no-ch">Impresora 3D Bambu Lab P1S</a></li>
+<li class=""><a href="../html/cortadora-laser-creality-falcon2-pro.html" class=" no-ch">Cortadora láser Creality Falcon2 Pro</a></li>
+<li class=""><a href="../html/ideas-por-materia.html" class=" no-ch">Ideas por materia</a></li>
+<li class=""><a href="../html/creditos-y-licencias.html" class=" no-ch">Créditos y licencias</a></li>
+</ul></nav><main id="page-kit-de-sensores-para-microbit" class="page">
+<header class="main-header">
+<div class="package-header"><p class="package-title">Escuela 4.0 en el Majuelo</p></div>
+<div class="page-header"><h1 class="page-title">Kit de sensores para micro:bit</h1></div>
+</header>
+<div id="page-content-page-kit-de-sensores-para-microbit" class="page-content">
+<article class="box no-header"><div class="box-content">
+<div class="idevice_node text" data-idevice-type="text"><div class="marco marco-nota"><p class="marco-titulo">En resumen</p>
+<ul>
+<li><strong>Qué es:</strong> una caja de ACEBOTT con una <strong>placa de expansión para micro:bit</strong> y unos <strong>30 módulos</strong>: sensores (humedad del suelo, ultrasonidos, luz, temperatura, sonido, color…) y actuadores (relé, minibomba de agua, servos, motor, pantallas, LED).</li>
+<li><strong>Para quién:</strong> proyectos de 1.º ESO a Bachillerato en Biología, Física y Química, Matemáticas y Tecnología: riego automático, estación meteorológica, semáforo, alarma.</li>
+<li><strong>Necesita una micro:bit:</strong> se usan las del lote de <a href="microbit-go.html">micro:bit GO</a>. Lee antes su guía.</li>
+<li><strong>Tiempo para empezar:</strong> 10 minutos.</li>
+<li><strong>Unidades:</strong> 28 cajas (<code>SEN-01</code> a <code>SEN-28</code>). Almacén del aula 37, armario con corredera (parte baja).</li>
+</ul>
+</div>
+<div class="marco marco-teoria"><p class="marco-titulo">Nombre en la ficha oficial</p>
+<p>La ficha de la Junta lo llama «Innovation Box» (lote L3P10). Lo que ha llegado al centro es el <strong>Kit de sensores para micro:bit de ACEBOTT</strong>. Manda lo que trae la caja.</p>
+</div>
+<section class="level2" id="qué-hay-en-la-caja">
+<h2 class="">Qué hay en la caja</h2>
+<ul>
+<li><strong>Placa de expansión (shield)</strong> donde se encaja la micro:bit de canto.</li>
+<li><strong>Pantallas:</strong> OLED de 1,3” y LCD 1602 (ambas I2C).</li>
+<li><strong>Actuadores:</strong> relé de 1 canal · 2 servos de 180° · 2 servos de rotación continua · motor y su controladora L298N · <strong>minibomba de agua</strong> de 3-5 V · zumbador · LED RGB · LED rojo, verde y azul.</li>
+<li><strong>Sensores:</strong> ultrasonidos (distancia) · joystick · 2 pulsadores · sonido · luz · temperatura LM35 · presión · color · inclinación · infrarrojos de obstáculos · <strong>humedad del suelo</strong>.</li>
+<li><strong>Conexión:</strong> placa de prototipos (protoboard) y cables Dupont.</li>
+</ul>
+<p>La lista exacta está en la tapa de cada caja: úsala para comprobar al devolver.</p>
+</section>
+<section class="level2" id="lo-que-necesitas-en-el-ordenador">
+<h2 class="">Lo que necesitas en el ordenador</h2>
+<table class="caption-top table tabla-datos">
+<thead>
+<tr class="header">
+<th>Para…</th>
+<th>Herramienta</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programar</td>
+<td><strong>MakeCode</strong> · <a class="uri" href="https://makecode.microbit.org">https://makecode.microbit.org</a> + extensión <strong>AcebottKit</strong></td>
+<td><em>Extensiones</em> → pegar <code>https://github.com/ACEBOTTteam/AcebottKit</code> → aparece la categoría «Acebott» con un bloque por sensor</td>
+</tr>
+<tr class="even">
+<td>Pantallas o sensores sin bloque propio</td>
+<td>Extensiones de MakeCode «OLED SSD1306», «LCD1602 I2C», «BMP280»</td>
+<td>Solo si la extensión de ACEBOTT no lo cubre</td>
+</tr>
+</tbody>
+</table>
+<div class="marco marco-formula"><p class="marco-titulo">La extensión se descarga de GitHub</p>
+<p>Si la red del centro bloquea GitHub, no se carga. Solución práctica: la coordinación prepara un proyecto <code>.hex</code> con la extensión ya añadida y lo comparte; al abrirlo en MakeCode, la extensión viene dentro.</p>
+</div>
+</section>
+<section class="level2" id="puesta-en-marcha-tu-primera-vez-10-minutos">
+<h2 class="">Puesta en marcha: tu primera vez (10 minutos)</h2>
+<ol type="1">
+<li>Encaja la micro:bit en la placa de expansión (pantalla hacia el lado de los módulos; mira la foto de la tapa).</li>
+<li>Conecta un <strong>módulo LED</strong> a la placa con 3 cables siguiendo los <strong>colores</strong>: negro (G) a GND, rojo (V) a VCC, amarillo (S) al pin de señal, por ejemplo P0.</li>
+<li>Conecta el cable USB <strong>a la micro:bit</strong> (no a la placa de expansión).</li>
+<li>En MakeCode: <em>Nuevo proyecto</em> → añade la extensión AcebottKit → «para siempre: LED P0 encendido / pausa / apagado / pausa».</li>
+<li>Descarga a la micro:bit. Si el LED parpadea, el kit funciona.</li>
+</ol>
+</section>
+<section class="level2" id="tu-primera-sesión-con-el-alumnado">
+<h2 class="">Tu primera sesión con el alumnado</h2>
+<ol type="1">
+<li>Un kit y una micro:bit (con su cable) por pareja.</li>
+<li>Escribe en la pizarra qué módulo va a qué pin.</li>
+<li>Progresión que funciona, una sesión cada paso: <strong>LED y pulsador</strong> → <strong>luz o sonido en la pantalla de la micro:bit</strong> → <strong>ultrasonidos y zumbador (sensor de aparcamiento)</strong> → <strong>temperatura en la pantalla OLED</strong> → <strong>humedad del suelo, relé y bomba (riego)</strong> → <strong>servo y sensor de color (clasificador)</strong>.</li>
+<li>Al terminar: desconectar tirando del conector (no del cable), cada módulo a su hueco y recuento con la lista de la tapa.</li>
+</ol>
+</section>
+<section class="level2" id="seguridad">
+<h2 class="">Seguridad</h2>
+<ul>
+<li><strong>Motores, bomba y servos necesitan alimentación propia:</strong> portapilas en la entrada de alimentación de la placa de expansión, con la masa (GND) común. Nunca desde el USB de la micro:bit: se reinicia o se daña.</li>
+<li><strong>Relé: solo baja tensión</strong> (bomba, tira LED, ventilador de 5-12 V). <strong>Prohibido conectarlo a 230 V</strong>, aunque el módulo lo admita.</li>
+<li><strong>Bomba de agua:</strong> funciona sumergida; en seco se quema. Siempre a través del <strong>relé</strong> (o de la controladora), nunca directa a un pin. El agua, en un recipiente aparte y lejos de placas y ordenadores.</li>
+<li>La micro:bit trabaja a 3,3 V: los módulos de 5 V (LCD, relé, ultrasonidos) se alimentan desde la salida de 5 V de la placa de expansión.</li>
+<li>Un módulo I2C conectado al revés se quema: revisa los colores antes de dar corriente.</li>
+</ul>
+</section>
+<section class="level2" id="si-algo-falla">
+<h2 class="">Si algo falla</h2>
+<table class="caption-top table tabla-datos">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Síntoma</th>
+<th>Causa probable</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>No aparece la extensión al pegar la dirección</td>
+<td>La red bloquea GitHub</td>
+<td>Usar el <code>.hex</code> preparado por la coordinación</td>
+</tr>
+<tr class="even">
+<td>El sensor devuelve siempre 0 o el máximo</td>
+<td>Cable de señal en otro pin, o VCC y GND cambiados</td>
+<td>Revisar colores y el pin elegido en el bloque</td>
+</tr>
+<tr class="odd">
+<td>La LCD se enciende sin texto</td>
+<td>Contraste o dirección I2C</td>
+<td>Girar el potenciómetro de detrás; probar la otra dirección (0x27 o 0x3F)</td>
+</tr>
+<tr class="even">
+<td>El servo tiembla y la micro:bit se reinicia</td>
+<td>Consume demasiado por USB</td>
+<td>Portapilas en la placa de expansión</td>
+</tr>
+<tr class="odd">
+<td>La bomba no arranca</td>
+<td>Conectada a un pin directamente</td>
+<td>Siempre por el relé y con portapilas</td>
+</tr>
+<tr class="even">
+<td>Riega con la tierra mojada</td>
+<td>En ese sensor el valor sube al secarse</td>
+<td>Mirar el valor en seco y en húmedo y cambiar <code>&lt;</code> por <code>&gt;</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="level2" id="ideas-para-el-aula">
+<h2 class="">Ideas para el aula</h2>
+<p>Propuestas adaptadas del curso <em>CTRL + ALT + FUTURO</em> (CEP de Castilleja de la Cuesta y Consejería de Desarrollo Educativo y FP). Vinculación curricular según el curso (Orden de 30 de mayo de 2023). Revísala con tu programación.</p>
+<section class="level3" id="riego-automático-el-olivar-inteligente">
+<h3 class="">Riego automático (el «Olivar Inteligente»)</h3>
+<p><strong>Biología y Geología, Tecnología y Digitalización · 3.º ESO · 1 sesión + registro de datos</strong></p>
+<ul>
+<li><strong>Reto:</strong> «¿Cómo podríamos ahorrar agua en el huerto del centro con un riego automático?»</li>
+<li><strong>Qué hacen:</strong> miden la humedad de la tierra en seco y recién regada, eligen un <strong>umbral</strong> entre los dos valores y programan: si la humedad baja del umbral, se enciende un LED de aviso y el relé activa la bomba unos segundos. Prueban en una maceta, registran datos varios días y ajustan.</li>
+<li><strong>Programa base:</strong> <em>al iniciar: umbral = 400</em> · <em>para siempre: humedad = lectura analógica P1; si humedad &lt; umbral → LED P0 encendido, relé P2 encendido 2 s y apagado; si no → LED apagado; pausa 10 s</em>.</li>
+<li><strong>Empieza por el aviso:</strong> primero solo el LED; el relé y la bomba, cuando el aviso funcione.</li>
+<li><strong>Más nivel:</strong> añadir sensor de temperatura y luz («solo riega de día»), varias plantas o comunicar placas por radio.</li>
+<li><strong>Seguridad:</strong> bomba por relé y con portapilas; placa y conexiones en alto, lejos del agua.</li>
+<li><strong>Vinculación curricular:</strong> ByG · CE3, CE5 · CEv 3.2, 3.3, 5.2 · SB BYG.3.A.4, BYG.3.A.6, BYG.3.B.3 — TyD · CE5 · CEv 5.1, 5.3 · SB TYD.3.C.2, TYD.3.C.3.</li>
+</ul>
+</section>
+<section class="level3" id="estación-ambiental">
+<h3 class="">Estación ambiental</h3>
+<p><strong>Física y Química, Biología y Geología, Matemáticas · 3.º ESO · 1 sesión + toma de datos</strong></p>
+<ul>
+<li><strong>Qué hacen:</strong> deciden qué medir (temperatura, luz, humedad, sonido, presión), registran un dato por minuto durante una jornada en varios puntos del centro, distinguen lecturas analógicas (un rango de valores) y digitales (sí/no) y analizan los datos en una hoja de cálculo.</li>
+<li><strong>Clave técnica:</strong> la temperatura de la micro:bit es la del procesador; el <strong>LM35</strong> del kit da la del aire. La pantalla OLED permite ver los datos sin ordenador.</li>
+<li><strong>Vinculación curricular:</strong> FyQ · CE2, CE3 · CEv 2.1, 3.1 · SB FYQ.3.A.2, FYQ.3.A.4 — ByG · CE3 · CEv 3.1, 3.4 · SB BYG.3.A.1, BYG.3.A.7 — Mat · CE6, CE7 · CEv 6.1, 7.1 · SB MAT.3.E.1.1-3.</li>
+</ul>
+</section>
+<section class="level3" id="semáforo-inteligente">
+<h3 class="">Semáforo inteligente</h3>
+<p><strong>Tecnología y Digitalización · 2.º ESO · 1-2 sesiones</strong></p>
+<ul>
+<li><strong>Qué hacen:</strong> programan los estados y tiempos de un semáforo para una maqueta de cartón (verde 5 s, ámbar 2 s, rojo 5 s), añaden un <strong>pulsador de peatones</strong> que alarga la fase en rojo y, si da tiempo, una <strong>barrera con servo</strong>.</li>
+<li><strong>Clave técnica:</strong> la pulsación se guarda en una variable con un evento («al presionar») para no perderla durante las pausas. El kit trae LED rojo, verde y azul sueltos y un LED RGB: usa el RGB para el ámbar o simula el semáforo con tres iconos en la pantalla de la micro:bit.</li>
+<li><strong>Vinculación curricular:</strong> TyD · CE5 · CEv 5.1, 5.3 · SB TYD.2.C.1, TYD.2.C.3.</li>
+</ul>
+</section>
+<section class="level3" id="cuentos-sensoriales-interactivos">
+<h3 class="">Cuentos sensoriales interactivos</h3>
+<p><strong>Lengua Castellana y Literatura, Tecnología y Digitalización · 2.º ESO · 2-3 sesiones</strong></p>
+<ul>
+<li><strong>Qué hacen:</strong> escriben un relato con <strong>ramas</strong> que cambian según el entorno: si hay poca luz, la historia sigue por un camino; si hay ruido, por otro. Diseñan el guion gráfico y el árbol de decisiones en papel y programan la micro:bit para mostrar o anunciar cada rama.</li>
+<li><strong>Clave técnica:</strong> basta con los sensores de luz y sonido del kit (o los de la propia micro:bit).</li>
+<li><strong>Vinculación curricular:</strong> LCL 2.º · CE4, CE5 · CEv 4.2, 5.2 · SB LCL.2.B.2.1, LCL.2.B.2.2 — TyD 2.º · CE2, CE5 · CEv 2.1, 5.1, 5.3 · SB TYD.2.A.1, TYD.2.C.1, TYD.2.C.3, TYD.2.C.4.</li>
+</ul>
+</section>
+</section>
+<section class="level2" id="vídeos">
+<h2 class="">Vídeos</h2>
+<p>
+<iframe allowfullscreen="" frameborder="0" height="315" loading="lazy" src="https://www.youtube-nocookie.com/embed/kwQ1e28t1M8" title="Micro:bit y sensor de humedad de suelo: riego automático" width="560">
+</iframe>
+</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=kwQ1e28t1M8">Micro:bit y sensor de humedad de suelo: sistema de riego automático</a> — Alex7 Tutoriales · 2 min · español.</li>
+<li><a href="https://www.youtube.com/watch?v=j7rm-bq3Y0A">Detector de humedad de una planta: proyecto micro:bit</a> — CienciaTec · 10 min · español.</li>
+<li><a href="https://www.youtube.com/watch?v=_nI336ZbHcQ">Micro:bit y sensor de distancia ultrasónico</a> — Saint Eunan’s College · 7 min.</li>
+</ul>
+</section>
+<section class="level2" id="para-saber-más">
+<h2 class="">Para saber más</h2>
+<ul>
+<li>Extensión de MakeCode: <a class="uri" href="https://github.com/ACEBOTTteam/AcebottKit">https://github.com/ACEBOTTteam/AcebottKit</a></li>
+<li>Documentación y tutoriales de ACEBOTT: <a class="uri" href="https://acebott.com/docs">https://acebott.com/docs</a></li>
+<li>Guía de la <a href="microbit-go.html">micro:bit GO</a>.</li>
+<li>Ficha técnica de la dotación: <a href="https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/04/L3P10-Sensores-y-actuadores.pdf">L3P10 Sensores y actuadores</a></li>
+</ul>
+</section></div>
+</div></article>
+</div></main>
+<div class="nav-buttons"><a href="microbit-go.html" class="nav-button nav-button-left"><span>Anterior</span></a><a href="robot-maqueen-plus-v2.html" class="nav-button nav-button-right"><span>Siguiente</span></a></div>
+<footer id="siteFooter"><div id="siteFooterContent">
+<div id="packageLicense" class="cc cc-by-sa"><p><span class="license-label">Licencia: </span>
+<a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">Creative Commons: Reconocimiento - compartir igual 4.0</a></p></div>
+</div></footer>
+</div>
+</body></html>
