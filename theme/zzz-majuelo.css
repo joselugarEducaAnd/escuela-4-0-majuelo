@@ -584,17 +584,3 @@ button.toggler:hover, button.toggler:focus,
   .csee { break-inside: avoid; }
   .csee .csee-proj { display: none; }
 }
-
-
-/* qmd-a-elpx: escala img + math + centrado de figuras */
-.exe-content img{max-width:100%;height:auto}
-.exe-content mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden}
-/* imágenes/figuras (y su marco) centradas — override de
-   Bootstrap .figure{display:inline-block} que las dejaba a la izq. */
-.exe-content figure.figure,
-.exe-content figure{display:block !important;text-align:center;margin-left:auto;margin-right:auto}
-.exe-content figure > p{text-align:center;margin-left:auto;margin-right:auto}
-.exe-content figure img{display:inline-block;float:none;margin:0 auto}
-.exe-content .page-content > p > img{display:block;margin-left:auto;margin-right:auto}
-/* marcos/recuadros: ancho de lectura pero centrados en la columna */
-.exe-content .marco,.exe-content .bloque,.exe-content [class*="marco-"]:not([class*="titulo"]),.exe-content [class*="bloque-"]:not([class*="titulo"]){margin-left:auto;margin-right:auto}

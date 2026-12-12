@@ -1,54 +1,64 @@
 <!DOCTYPE html>
-<html lang="es" id="exe-page">
+<html lang="es" id="exe-20261212154912PAGE04">
 <head>
 <meta charset="utf-8">
-<meta name="generator" content="eXeLearning v4 (qmd-a-elpx)">
+<meta name="generator" content="eXeLearning v4.0.6">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ESP32 Plus + shield de sensores – Escuela 4.0 en el Majuelo</title>
+<meta name="exe-pass-score" content="5">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<title>ESP32 Plus + shield de sensores | Escuela 4.0 en el Majuelo</title>
 <link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
 <meta name="description" content="Escuela 4.0 en el Majuelo">
-<script>document.querySelector("html").classList.add("js");</script>
-<script src="../libs/jquery/jquery.min.js"> </script>
-<script src="../libs/common_i18n.js"> </script>
-<script src="../libs/common.js"> </script>
-<script src="../libs/exe_export.js"> </script>
-<script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script>
-<link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
 <script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
-<link rel="stylesheet" href="../content/css/base.css">
-<script src="../theme/style.js"> </script>
-<link rel="stylesheet" href="../theme/style.css">
-<link rel="stylesheet" href="../theme/zzz-majuelo.css">
-<!-- MathJax: unicamente el motor local de eXe 4 (v3, SVG). Config (delimitadores
-     + extensiones incl. enclose) via libs/common.js. Sin motor remoto heredado. -->
-<script src="../libs/exe_math/tex-mml-svg.js" id="MathJax-script"> </script>
+<script src="../libs/exe_highlighter/exe_highlighter.js"> </script>
+<link rel="stylesheet" href="../libs/exe_highlighter/exe_highlighter.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/zzz-majuelo.js"> </script><link rel="stylesheet" href="../theme/style.css"><link rel="stylesheet" href="../theme/zzz-majuelo.css">
 </head>
 <body class="exe-export exe-web-site">
 <script>document.body.className+=" js"</script>
-<div class="exe-content exe-export pre-js siteNav-hidden"><nav id="siteNav"><ul>
-<li class=""><a href="../index.html" class=" main-node no-ch">Bienvenida</a></li>
-<li class=""><a href="../html/microbit-go.html" class=" no-ch">micro:bit GO</a></li>
-<li class=""><a href="../html/kit-de-sensores-para-microbit.html" class=" no-ch">Kit de sensores para micro:bit</a></li>
-<li class=""><a href="../html/robot-maqueen-plus-v2.html" class=" no-ch">Robot Maqueen Plus V2</a></li>
-<li class="active"><a href="../html/esp32-plus-shield-de-sensores.html" class="active no-ch">ESP32 Plus + shield de sensores</a></li>
-<li class=""><a href="../html/echidna-black-v2.html" class=" no-ch">Echidna Black V2</a></li>
-<li class=""><a href="../html/kit-e-textiles-halopanel.html" class=" no-ch">Kit e-Textiles (HaloPanel)</a></li>
-<li class=""><a href="../html/impresora-3d-bambu-lab-p1s.html" class=" no-ch">Impresora 3D Bambu Lab P1S</a></li>
-<li class=""><a href="../html/cortadora-laser-creality-falcon2-pro.html" class=" no-ch">Cortadora láser Creality Falcon2 Pro</a></li>
-<li class=""><a href="../html/ideas-por-materia.html" class=" no-ch">Ideas por materia</a></li>
-<li class=""><a href="../html/creditos-y-licencias.html" class=" no-ch">Créditos y licencias</a></li>
-</ul></nav><main id="page-esp32-plus-shield-de-sensores" class="page">
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#20261212154912PAGE04" id="skipNav">Saltar al contenido</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Bienvenida</a>
+</li>
+<li> <a href="../html/microbit-go.html" class="no-ch">micro:bit GO</a>
+</li>
+<li> <a href="../html/kit-de-sensores-para-microbit.html" class="no-ch">Kit de sensores para micro:bit</a>
+</li>
+<li> <a href="../html/robot-maqueen-plus-v2.html" class="no-ch">Robot Maqueen Plus V2</a>
+</li>
+<li class="active"> <a href="../html/esp32-plus-shield-de-sensores.html" class="active no-ch">ESP32 Plus + shield de sensores</a>
+</li>
+<li> <a href="../html/echidna-black-v2.html" class="no-ch">Echidna Black V2</a>
+</li>
+<li> <a href="../html/kit-e-textiles-halopanel.html" class="no-ch">Kit e-Textiles (HaloPanel)</a>
+</li>
+<li> <a href="../html/impresora-3d-bambu-lab-p1s.html" class="no-ch">Impresora 3D Bambu Lab P1S</a>
+</li>
+<li> <a href="../html/cortadora-laser-creality-falcon2-pro.html" class="no-ch">Cortadora láser Creality Falcon2 Pro</a>
+</li>
+<li> <a href="../html/ideas-por-materia.html" class="no-ch">Ideas por materia</a>
+</li>
+<li> <a href="../html/creditos-y-licencias.html" class="no-ch">Créditos y licencias</a>
+</li>
+</ul>
+</nav><main id="20261212154912PAGE04" class="page"> 
 <header class="main-header">
 <div class="package-header"><p class="package-title">Escuela 4.0 en el Majuelo</p></div>
 <div class="page-header"><h1 class="page-title">ESP32 Plus + shield de sensores</h1></div>
-</header>
-<div id="page-content-page-esp32-plus-shield-de-sensores" class="page-content">
-<article class="box no-header"><div class="box-content">
-<div class="idevice_node text" data-idevice-type="text"><div class="marco marco-nota"><p class="marco-titulo">En resumen</p>
+</header><div id="page-content-20261212154912PAGE04" class="page-content">
+<article id="20261212154912BLK004" class="box no-header">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20261212154912IDEV004" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20261212154912IDEV004&quot;}">
+<div class="marco marco-nota"><p class="marco-titulo">En resumen</p>
 <ul>
 <li><strong>Qué es:</strong> la <strong>ACEBOTT ESP32 Plus</strong> es una placa con forma de Arduino UNO pero con <strong>wifi y bluetooth</strong>. El <strong>shield «9 en 1»</strong> se pincha encima y trae <strong>9 módulos ya soldados</strong> (pulsadores, LED, LED RGB, zumbador, potenciómetro, luz, temperatura, humedad e infrarrojos): <strong>sin cables ni protoboard</strong>.</li>
 <li><strong>Para quién:</strong> Tecnología, Digitalización y Computación y Robótica de 3.º-4.º ESO y Bachillerato; proyectos conectados (IoT): ver datos en el móvil, domótica, estación meteorológica.</li>
-<li><strong>Dificultad:</strong> media-alta. Si es tu primer contacto con la programación de placas, empieza por la <a href="microbit-go.html">micro:bit</a>.</li>
+<li><strong>Dificultad:</strong> media-alta. Si es tu primer contacto con la programación de placas, empieza por la <a href="../index.html">micro:bit</a>.</li>
 <li><strong>Tiempo para empezar:</strong> 20 minutos (la primera vez, instalar el software).</li>
 <li><strong>Unidades:</strong> 30 placas (<code>ESP-01</code> a <code>ESP-30</code>) y 30 shields (<code>SHD-NN</code>, con el mismo número que su placa). Almacén del aula 37, mueble blanco.</li>
 </ul>
@@ -166,15 +176,15 @@
 <li>Conecta el cable USB-B al ordenador. En Arduino IDE elige la placa <strong>ESP32 Dev Module</strong> y el puerto que aparece.</li>
 <li>Carga este programa de prueba: enciende y apaga el LED1 (GPIO 18) cada segundo.</li>
 </ol>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode cpp code-with-copy"><code class="sourceCode cpp"><span id="cb1-1"><a aria-hidden="true" href="#cb1-1" tabindex="-1"></a><span class="dt">void</span> setup<span class="op">()</span> <span class="op">{</span></span>
-<span id="cb1-2"><a aria-hidden="true" href="#cb1-2" tabindex="-1"></a>  pinMode<span class="op">(</span><span class="dv">18</span><span class="op">,</span> OUTPUT<span class="op">);</span>   <span class="co">// LED1 azul del shield</span></span>
-<span id="cb1-3"><a aria-hidden="true" href="#cb1-3" tabindex="-1"></a><span class="op">}</span></span>
-<span id="cb1-4"><a aria-hidden="true" href="#cb1-4" tabindex="-1"></a><span class="dt">void</span> loop<span class="op">()</span> <span class="op">{</span></span>
-<span id="cb1-5"><a aria-hidden="true" href="#cb1-5" tabindex="-1"></a>  digitalWrite<span class="op">(</span><span class="dv">18</span><span class="op">,</span> HIGH<span class="op">);</span></span>
-<span id="cb1-6"><a aria-hidden="true" href="#cb1-6" tabindex="-1"></a>  delay<span class="op">(</span><span class="dv">1000</span><span class="op">);</span></span>
-<span id="cb1-7"><a aria-hidden="true" href="#cb1-7" tabindex="-1"></a>  digitalWrite<span class="op">(</span><span class="dv">18</span><span class="op">,</span> LOW<span class="op">);</span></span>
-<span id="cb1-8"><a aria-hidden="true" href="#cb1-8" tabindex="-1"></a>  delay<span class="op">(</span><span class="dv">1000</span><span class="op">);</span></span>
-<span id="cb1-9"><a aria-hidden="true" href="#cb1-9" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></div>
+<pre><code class="language-cpp">void setup() {
+  pinMode(18, OUTPUT);   // LED1 azul del shield
+}
+void loop() {
+  digitalWrite(18, HIGH);
+  delay(1000);
+  digitalWrite(18, LOW);
+  delay(1000);
+}</code></pre>
 <ol start="4" type="1">
 <li>Si parpadea, todo funciona. Para ver datos, usa el <strong>monitor serie a 115200 baudios</strong>.</li>
 </ol>
@@ -187,7 +197,7 @@
 <li><strong>LED y pulsador</strong> (encender LED1 con SW1).</li>
 <li><strong>Zumbador y potenciómetro</strong> (el potenciómetro cambia el tono).</li>
 <li><strong>Temperatura y luz al monitor serie.</strong></li>
-<li><strong>DHT11 y pantalla OLED</strong> (la pantalla está en el <a href="kit-de-sensores-para-microbit.html">kit de sensores</a>).</li>
+<li><strong>DHT11 y pantalla OLED</strong> (la pantalla está en el <a href="../html/microbit-go.html">kit de sensores</a>).</li>
 <li><strong>Wifi:</strong> la placa crea su propia red y muestra la temperatura en una página que se abre con el móvil.</li>
 <li><strong>Mando de infrarrojos.</strong></li>
 </ol>
@@ -276,7 +286,7 @@
 <section class="level2" id="vídeos">
 <h2 class="">Vídeos</h2>
 <p>
-<iframe allowfullscreen="" frameborder="0" height="315" loading="lazy" src="https://www.youtube-nocookie.com/embed/PaKaEcGF0iY" title="Placa ESP32 Plus Acebott: puesta en marcha" width="560">
+<iframe allowfullscreen="" frameborder="0" height="315" loading="lazy" src="https://www.youtube-nocookie.com/embed/PaKaEcGF0iY" title="Placa ESP32 Plus Acebott: puesta en marcha" width="560" referrerpolicy="strict-origin-when-cross-origin">
 </iframe>
 </p>
 <ul>
@@ -292,13 +302,18 @@
 <li>ACECode y tutoriales en español: <a class="uri" href="https://acebott.com/es/docs/getting-started-with-acecode">https://acebott.com/es/docs/getting-started-with-acecode</a></li>
 <li>Fichas técnicas de la dotación: <a href="https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/04/L3P07-Placa-desarrollo-avanzada-IoT.pdf">L3P07 Placa avanzada IoT</a> · <a href="https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/04/L3P08-Modulo-expansion-prototipado.pdf">L3P08 Módulo de expansión</a></li>
 </ul>
-</section></div>
-</div></article>
-</div></main>
-<div class="nav-buttons"><a href="robot-maqueen-plus-v2.html" class="nav-button nav-button-left"><span>Anterior</span></a><a href="echidna-black-v2.html" class="nav-button nav-button-right"><span>Siguiente</span></a></div>
-<footer id="siteFooter"><div id="siteFooterContent">
-<div id="packageLicense" class="cc cc-by-sa"><p><span class="license-label">Licencia: </span>
-<a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">Creative Commons: Reconocimiento - compartir igual 4.0</a></p></div>
+</section>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/robot-maqueen-plus-v2.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/echidna-black-v2.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc cc-by-sa"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">Creative Commons: Reconocimiento - compartir igual 4.0</a></p>
+</div>
 </div></footer>
 </div>
-</body></html>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>
